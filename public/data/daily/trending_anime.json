@@ -1,6 +1,6 @@
 {
-  "version": 1796410662047,
-  "fetchedAt": "2026-12-04T18:57:42.047Z",
+  "version": 1796434978629,
+  "fetchedAt": "2026-12-05T01:42:58.629Z",
   "anime": [
     {
       "id": 195516,
@@ -171,42 +171,120 @@
       }
     },
     {
-      "id": 220622,
+      "id": 213457,
       "title": {
-        "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 4th-6th STAGE",
-        "english": "STEEL BALL RUN JoJo's Bizarre Adventure 4th - 6th STAGE",
-        "native": "スティール・ボール・ラン ジョジョの奇妙な冒険 4th-6th STAGE"
+        "romaji": "Fool Night",
+        "english": "Fool Night",
+        "native": "フールナイト"
       },
       "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220622-hndO4F9uiIRV.jpg",
-        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220622-hndO4F9uiIRV.jpg",
-        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220622-hndO4F9uiIRV.jpg"
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
+        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213457-gN5p1GZjK3zi.jpg",
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg"
       },
-      "bannerImage": null,
-      "description": "In the 4th STAGE, as they race toward Kansas City, Johnny Joestar and Gyro Zeppeli come face to face with a mysterious man who tells them, <i>\"If you kill me, you can leave this place\"... </i><br><br>\n\nWho is this man, and can they escape?<br><br>(Source: Netflix Anime, edited)",
+      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213457-5Y8ybSHL7utP.jpg",
+      "description": "The earth of the distant future is covered in thick clouds, and the sun no longer shines. Plants wither, and oxygen is thin. To fight extinction, humankind has developed a technology that turns humans into plants, providing a small amount of oxygen. Is this process sustainable? Is it ethical? Toshiro Kamiya must consider these questions as he’s faced with a difficult choice—save his family or save himself.\n<br><br>\nKamiya is at the end of his rope. His mother is ill, and his job barely pays for her medication, much less food. With few options left, he considers the life-changing process of transfloration. Ready to give his body up for a payday, Kamiya is about to explore the limits of society’s waning humanity.\n<br><br>\n(Source: VIZ Media)",
       "genres": [
-        "Action",
-        "Adventure",
         "Drama",
-        "Mystery",
-        "Supernatural"
+        "Psychological",
+        "Sci-Fi",
+        "Thriller"
       ],
-      "averageScore": null,
+      "averageScore": 81,
       "episodes": 12,
-      "status": "NOT_YET_RELEASED",
-      "season": "SUMMER",
-      "seasonYear": 2027,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2026,
       "studios": {
         "nodes": [
           {
-            "name": "david production"
+            "name": "Shaft"
+          },
+          {
+            "name": "Sunrise"
+          },
+          {
+            "name": "Netflix"
+          },
+          {
+            "name": "Shogakukan"
+          },
+          {
+            "name": "Bandai Namco Filmworks"
           }
         ]
       },
       "startDate": {
-        "year": 2027,
-        "month": 6,
-        "day": 25
+        "year": 2026,
+        "month": 11,
+        "day": 26
+      },
+      "endDate": {
+        "year": 2026,
+        "month": 11,
+        "day": 26
+      }
+    },
+    {
+      "id": 178083,
+      "title": {
+        "romaji": "Tokyo Revengers: Santen Sensou-hen",
+        "english": "Tokyo Revengers: War of the Three Titans Arc",
+        "native": "東京リベンジャーズ 三天戦争編"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
+        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178083-bg7pg6TCHwtG.jpg",
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg"
+      },
+      "bannerImage": null,
+      "description": "Sequel to <i>Tokyo Revengers: Tenjiku-hen</i>.",
+      "genres": [
+        "Action",
+        "Drama",
+        "Romance",
+        "Supernatural"
+      ],
+      "averageScore": 78,
+      "episodes": 13,
+      "status": "RELEASING",
+      "season": "FALL",
+      "seasonYear": 2026,
+      "studios": {
+        "nodes": [
+          {
+            "name": "Pony Canyon"
+          },
+          {
+            "name": "LIDENFILMS"
+          },
+          {
+            "name": "Kodansha"
+          },
+          {
+            "name": "Sammy"
+          },
+          {
+            "name": "AT-X"
+          },
+          {
+            "name": "Mainichi Broadcasting System"
+          },
+          {
+            "name": "Ultra Super Pictures"
+          },
+          {
+            "name": "Studio Mausu"
+          },
+          {
+            "name": "HI Production"
+          }
+        ]
+      },
+      "startDate": {
+        "year": 2026,
+        "month": 10,
+        "day": 3
       },
       "endDate": {
         "year": null,
@@ -289,65 +367,42 @@
       }
     },
     {
-      "id": 178083,
+      "id": 220622,
       "title": {
-        "romaji": "Tokyo Revengers: Santen Sensou-hen",
-        "english": "Tokyo Revengers: War of the Three Titans Arc",
-        "native": "東京リベンジャーズ 三天戦争編"
+        "romaji": "JoJo no Kimyou na Bouken: Steel Ball Run - 4th-6th STAGE",
+        "english": "STEEL BALL RUN JoJo's Bizarre Adventure 4th - 6th STAGE",
+        "native": "スティール・ボール・ラン ジョジョの奇妙な冒険 4th-6th STAGE"
       },
       "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx178083-bg7pg6TCHwtG.jpg",
-        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx178083-bg7pg6TCHwtG.jpg",
-        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx178083-bg7pg6TCHwtG.jpg"
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx220622-hndO4F9uiIRV.jpg",
+        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx220622-hndO4F9uiIRV.jpg",
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220622-hndO4F9uiIRV.jpg"
       },
       "bannerImage": null,
-      "description": "Sequel to <i>Tokyo Revengers: Tenjiku-hen</i>.",
+      "description": "In the 4th STAGE, as they race toward Kansas City, Johnny Joestar and Gyro Zeppeli come face to face with a mysterious man who tells them, <i>\"If you kill me, you can leave this place\"... </i><br><br>\n\nWho is this man, and can they escape?<br><br>(Source: Netflix Anime, edited)",
       "genres": [
         "Action",
+        "Adventure",
         "Drama",
-        "Romance",
+        "Mystery",
         "Supernatural"
       ],
-      "averageScore": 78,
-      "episodes": 13,
-      "status": "RELEASING",
-      "season": "FALL",
-      "seasonYear": 2026,
+      "averageScore": null,
+      "episodes": 12,
+      "status": "NOT_YET_RELEASED",
+      "season": "SUMMER",
+      "seasonYear": 2027,
       "studios": {
         "nodes": [
           {
-            "name": "Pony Canyon"
-          },
-          {
-            "name": "LIDENFILMS"
-          },
-          {
-            "name": "Kodansha"
-          },
-          {
-            "name": "Sammy"
-          },
-          {
-            "name": "AT-X"
-          },
-          {
-            "name": "Mainichi Broadcasting System"
-          },
-          {
-            "name": "Ultra Super Pictures"
-          },
-          {
-            "name": "Studio Mausu"
-          },
-          {
-            "name": "HI Production"
+            "name": "david production"
           }
         ]
       },
       "startDate": {
-        "year": 2026,
-        "month": 10,
-        "day": 3
+        "year": 2027,
+        "month": 6,
+        "day": 25
       },
       "endDate": {
         "year": null,
@@ -415,118 +470,6 @@
       }
     },
     {
-      "id": 213457,
-      "title": {
-        "romaji": "Fool Night",
-        "english": "Fool Night",
-        "native": "フールナイト"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx213457-gN5p1GZjK3zi.jpg",
-        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx213457-gN5p1GZjK3zi.jpg",
-        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213457-gN5p1GZjK3zi.jpg"
-      },
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/213457-5Y8ybSHL7utP.jpg",
-      "description": "The earth of the distant future is covered in thick clouds, and the sun no longer shines. Plants wither, and oxygen is thin. To fight extinction, humankind has developed a technology that turns humans into plants, providing a small amount of oxygen. Is this process sustainable? Is it ethical? Toshiro Kamiya must consider these questions as he’s faced with a difficult choice—save his family or save himself.\n<br><br>\nKamiya is at the end of his rope. His mother is ill, and his job barely pays for her medication, much less food. With few options left, he considers the life-changing process of transfloration. Ready to give his body up for a payday, Kamiya is about to explore the limits of society’s waning humanity.\n<br><br>\n(Source: VIZ Media)",
-      "genres": [
-        "Drama",
-        "Psychological",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "averageScore": 81,
-      "episodes": 12,
-      "status": "FINISHED",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "studios": {
-        "nodes": [
-          {
-            "name": "Shaft"
-          },
-          {
-            "name": "Sunrise"
-          },
-          {
-            "name": "Netflix"
-          },
-          {
-            "name": "Shogakukan"
-          },
-          {
-            "name": "Bandai Namco Filmworks"
-          }
-        ]
-      },
-      "startDate": {
-        "year": 2026,
-        "month": 11,
-        "day": 26
-      },
-      "endDate": {
-        "year": 2026,
-        "month": 11,
-        "day": 26
-      }
-    },
-    {
-      "id": 204650,
-      "title": {
-        "romaji": "Tougen Anki: Nikko・Kegon no Taki-hen",
-        "english": "TOUGEN ANKI: Nikko Kegon Falls Arc",
-        "native": "桃源暗鬼 日光・華厳の滝編"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png",
-        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204650-cAQOzQ84Lwk8.png",
-        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204650-cAQOzQ84Lwk8.png"
-      },
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204650-MpownoVlYv69.jpg",
-      "description": "After battling in Kyoto and Nerima, the Rasetsu Academy students have grown stronger. But Yaoroshi leaves the academy to join the Oni Brigade for their \"the total eradication of the Momotaro.\"\n<br><br>\nWhen Shiki realizes that they also target noncombatants, he sets out after Yaoroshi to bring him back. Meanwhile in Nikko, there's a research facility for horrific experiments atop the old Kegon Falls…\n<br><br>\n(Source: REMOW)",
-      "genres": [
-        "Action",
-        "Mystery",
-        "Supernatural"
-      ],
-      "averageScore": 73,
-      "episodes": 12,
-      "status": "RELEASING",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "studios": {
-        "nodes": [
-          {
-            "name": "Studio Hibari"
-          },
-          {
-            "name": "Pony Canyon"
-          },
-          {
-            "name": "Dentsu"
-          },
-          {
-            "name": "Nippon Television Network"
-          },
-          {
-            "name": "Akita Shoten"
-          },
-          {
-            "name": "Studio Hibari"
-          }
-        ]
-      },
-      "startDate": {
-        "year": 2026,
-        "month": 10,
-        "day": 2
-      },
-      "endDate": {
-        "year": null,
-        "month": null,
-        "day": null
-      }
-    },
-    {
       "id": 213805,
       "title": {
         "romaji": "Koori no Jouheki 2nd Season",
@@ -576,51 +519,6 @@
         "year": 2026,
         "month": 12,
         "day": 24
-      }
-    },
-    {
-      "id": 203275,
-      "title": {
-        "romaji": "Demons' Crest",
-        "english": "Devils' Crest",
-        "native": "デモンズ・クレスト"
-      },
-      "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg",
-        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/b203275-YyNHygkzIjMC.jpg",
-        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/b203275-YyNHygkzIjMC.jpg"
-      },
-      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/203275-4qPKsW5SXLzC.jpg",
-      "description": "Sixth-grader Yuuma Ashihara and his twin sister, Sawa, are playing Actual Magic, a brand-new virtual reality MMORPG, when it suddenly begins fusing with the real world. Amid all the chaos and confusion, it becomes clear that death is lurking around every corner, including when Yuuma runs into his classmate Sumika. Before, she was one of the cutest girls in his class, but she’s since undergone a terrible metamorphosis—into one of the game’s horrifying monsters! From the author of Sword Art Online and Accel World comes a story beyond VR and AR, where gaming and reality are one and the same…and staying alive is just the beginning!\n<br><br>\n(Source: Yen Press)",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "averageScore": 53,
-      "episodes": null,
-      "status": "RELEASING",
-      "season": "FALL",
-      "seasonYear": 2026,
-      "studios": {
-        "nodes": [
-          {
-            "name": "Warner Bros. Japan"
-          },
-          {
-            "name": "Production I.G"
-          }
-        ]
-      },
-      "startDate": {
-        "year": 2026,
-        "month": 11,
-        "day": 6
-      },
-      "endDate": {
-        "year": null,
-        "month": null,
-        "day": null
       }
     },
     {
@@ -677,6 +575,63 @@
         "year": 2026,
         "month": 9,
         "day": 27
+      },
+      "endDate": {
+        "year": null,
+        "month": null,
+        "day": null
+      }
+    },
+    {
+      "id": 204650,
+      "title": {
+        "romaji": "Tougen Anki: Nikko・Kegon no Taki-hen",
+        "english": "TOUGEN ANKI: Nikko Kegon Falls Arc",
+        "native": "桃源暗鬼 日光・華厳の滝編"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx204650-cAQOzQ84Lwk8.png",
+        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx204650-cAQOzQ84Lwk8.png",
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204650-cAQOzQ84Lwk8.png"
+      },
+      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/204650-MpownoVlYv69.jpg",
+      "description": "After battling in Kyoto and Nerima, the Rasetsu Academy students have grown stronger. But Yaoroshi leaves the academy to join the Oni Brigade for their \"the total eradication of the Momotaro.\"\n<br><br>\nWhen Shiki realizes that they also target noncombatants, he sets out after Yaoroshi to bring him back. Meanwhile in Nikko, there's a research facility for horrific experiments atop the old Kegon Falls…\n<br><br>\n(Source: REMOW)",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Supernatural"
+      ],
+      "averageScore": 73,
+      "episodes": 12,
+      "status": "RELEASING",
+      "season": "FALL",
+      "seasonYear": 2026,
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio Hibari"
+          },
+          {
+            "name": "Pony Canyon"
+          },
+          {
+            "name": "Dentsu"
+          },
+          {
+            "name": "Nippon Television Network"
+          },
+          {
+            "name": "Akita Shoten"
+          },
+          {
+            "name": "Studio Hibari"
+          }
+        ]
+      },
+      "startDate": {
+        "year": 2026,
+        "month": 10,
+        "day": 2
       },
       "endDate": {
         "year": null,
@@ -787,67 +742,119 @@
       }
     },
     {
-      "id": 203490,
+      "id": 97940,
       "title": {
-        "romaji": "Uchi no Otouto-domo ga Sumimasen",
-        "english": "Please Excuse My Younger Brothers",
-        "native": "うちの弟どもがすみません"
+        "romaji": "Black Clover",
+        "english": "Black Clover",
+        "native": "ブラッククローバー"
       },
       "coverImage": {
-        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx203490-YQXiymUiDQNA.jpg",
-        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx203490-YQXiymUiDQNA.jpg",
-        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203490-YQXiymUiDQNA.jpg"
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx97940-fyh8o7gNbha0.png",
+        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx97940-fyh8o7gNbha0.png",
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx97940-fyh8o7gNbha0.png"
       },
-      "bannerImage": null,
-      "description": "The manga centers on high school student Ito Hazui. During her spring break at the end of her first year of high school, Ito's mother remarries, and Ito moves to live with her new family, becoming Ito Narita. Upon arriving at her new house, Ito is shocked to learn she now has four younger step-brothers. Ito tries her hardest to get along with all of the new members of her family, but the eldest brother Gen is a bit cold to her. However, under his aloof facade, he occasionally shows his kindness.\n<BR><BR>\n(Source: Anime News Network)",
+      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/97940-1URQdQ4U1a0b.jpg",
+      "description": "In a world where magic is everything, Asta and Yuno are both found abandoned at a church on the same day. While Yuno is gifted with exceptional magical powers, Asta is the only one in this world without any. At the age of fifteen, both receive grimoires, magic books that amplify their holder’s magic. Asta’s is a rare Grimoire of Anti-Magic that negates and repels his opponent’s spells. Being opposite but good rivals, Yuno and Asta are ready for the hardest of challenges to achieve their common dream: to be the Wizard King. Giving up is never an option!<br>\n<br>\n(Source: Crunchyroll)",
       "genres": [
+        "Action",
+        "Adventure",
         "Comedy",
-        "Romance",
-        "Slice of Life"
+        "Fantasy"
       ],
-      "averageScore": 69,
-      "episodes": 24,
+      "averageScore": 79,
+      "episodes": 170,
+      "status": "FINISHED",
+      "season": "FALL",
+      "seasonYear": 2017,
+      "studios": {
+        "nodes": [
+          {
+            "name": "Studio Pierrot"
+          },
+          {
+            "name": "Funimation"
+          },
+          {
+            "name": "TV Tokyo"
+          },
+          {
+            "name": "Crunchyroll"
+          },
+          {
+            "name": "Shueisha"
+          }
+        ]
+      },
+      "startDate": {
+        "year": 2017,
+        "month": 10,
+        "day": 3
+      },
+      "endDate": {
+        "year": 2021,
+        "month": 3,
+        "day": 30
+      }
+    },
+    {
+      "id": 159042,
+      "title": {
+        "romaji": "Tensei Shitara Ken Deshita 2nd Season",
+        "english": "Reincarnated as a Sword Season 2",
+        "native": "転生したら剣でした 第2期"
+      },
+      "coverImage": {
+        "large": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/medium/bx159042-GGFwlDskc5vR.png",
+        "medium": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/small/bx159042-GGFwlDskc5vR.png",
+        "extraLarge": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx159042-GGFwlDskc5vR.png"
+      },
+      "bannerImage": "https://s4.anilist.co/file/anilistcdn/media/anime/banner/159042-X0mqyaUFBkms.jpg",
+      "description": "The second season of <i>Tensei Shitara Ken Deshita</i>.<br><br>\n<i>Note: Each episode was streamed one week in advance of the TV broadcast starting on October 1, 2026 on Abema. Regular broadcasting began on October 8, 2026.</i>",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "averageScore": 75,
+      "episodes": 12,
       "status": "RELEASING",
-      "season": "SUMMER",
+      "season": "FALL",
       "seasonYear": 2026,
       "studios": {
         "nodes": [
           {
-            "name": "Lay-duce"
+            "name": "NBCUniversal Entertainment Japan"
           },
           {
-            "name": "Aniplex"
+            "name": "C2C"
           },
           {
-            "name": "Shueisha"
+            "name": "GREE Entertainment"
           },
           {
-            "name": "ABC Animation"
+            "name": "Micro Magazine Sha"
           },
           {
-            "name": "TOKYO MX"
+            "name": "JR Higashi Nihon Kikaku"
           },
           {
-            "name": "BS11"
+            "name": "BS Asahi"
           },
           {
-            "name": "Studio Flag"
+            "name": "NK Animation"
           },
           {
-            "name": "Movic"
+            "name": "Gentosha Comics"
           },
           {
-            "name": "HIKE"
-          },
-          {
-            "name": "whomor"
+            "name": "Micro House"
           }
         ]
       },
       "startDate": {
         "year": 2026,
-        "month": 7,
-        "day": 4
+        "month": 10,
+        "day": 1
       },
       "endDate": {
         "year": null,
