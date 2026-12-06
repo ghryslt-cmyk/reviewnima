@@ -1,7 +1,18 @@
 {
-  "version": 1796496233001,
-  "fetchedAt": "2026-12-05T18:43:53.001Z",
+  "version": 1796517497525,
+  "fetchedAt": "2026-12-06T00:38:17.525Z",
   "news": [
+    {
+      "title": "Murciélago Anime's New Video Unveils More Cast, Theme Songs, January 9 Debut",
+      "description": "Nichika Ōmori, Yō Taichi join cast",
+      "fullDescription": "Nichika Ōmori, Yō Taichi join cast",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-05/murcielago-anime-new-video-unveils-more-cast-theme-songs-january-9-debut/.244502",
+      "pubDate": "Sat, 05 Dec 2026 13:40:44 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244502/kv.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244502"
+    },
     {
       "title": "&#039;Murciélago&#039; Unveils Supporting Cast, Main Promo, Opening Theme",
       "description": "The official website of the Murci&eacute;lago television anime revealed two supporting cast, a key visual (pictured), the main promo, and opening theme on Sunday. The anime series adapting Kana Yoshimura&#039;s girls love manga will air on January 9, 2027 at 10:30 p.m. on Tokyo MX and BS11, followed...",
@@ -155,17 +166,6 @@
       "category": "Newspaper",
       "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244467/kakaotalk-20250908-173000909-02.jpg",
       "guid": "https://www.animenewsnetwork.com/cms/.244467"
-    },
-    {
-      "title": "Omniscient Reader Wins Grand Prize at 2026 World Webtoon Awards",
-      "description": "Other winners included: A Man's Man, Formula for Romance, Savior of Divine Blood, Yumi's Cells",
-      "fullDescription": "Other winners included: <i>A Man's Man</i>, <i>Formula for Romance</i>, <i>Savior of Divine Blood</i>, <i>Yumi's Cells</i>",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-04/omniscient-reader-wins-grand-prize-at-2026-world-webtoon-awards/.244466",
-      "pubDate": "Fri, 04 Dec 2026 15:15:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244466/ceremony-poster.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244466"
     }
   ],
   "total": 15
