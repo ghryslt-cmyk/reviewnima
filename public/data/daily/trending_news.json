@@ -1,7 +1,139 @@
 {
-  "version": 1796882306949,
-  "fetchedAt": "2026-12-10T05:58:26.949Z",
+  "version": 1796941546073,
+  "fetchedAt": "2026-12-10T22:25:46.073Z",
   "news": [
+    {
+      "title": "Cygames to Migrate 5 Games to Amazon Web Services After Unauthorized Access Incident at Current Server Provider NHN Techorus",
+      "description": "Affected games include Granblue Fantasy, Japanese version of Uma Musume Pretty Derby",
+      "fullDescription": "Affected games include <cite>Granblue Fantasy</cite>, Japanese version of <cite>Uma Musume Pretty Derby</cite>",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/cygames-to-migrate-5-games-to-amazon-web-services-after-unauthorized-access-incident-at-current-/.244657",
+      "pubDate": "Thu, 10 Dec 2026 15:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/244657/granblue-fantasy.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244657"
+    },
+    {
+      "title": "Netflix Streams Grotesqqque Anime Film Worldwide on December 25",
+      "description": "English-subbed trailer streamed for omnibus film with 3 stories",
+      "fullDescription": "English-subbed trailer streamed for omnibus film with 3 stories",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/netflix-streams-grotesqqque-anime-film-worldwide-on-december-25/.244654",
+      "pubDate": "Thu, 10 Dec 2026 10:35:08 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.9/239302/grotesqqque-kv.jfif.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244654"
+    },
+    {
+      "title": "Godzilla Minus Zero Falls to #3, Chiikawa Anime Film to #4 in Japan",
+      "description": "Live-action My Sister's Boyfriend film opens at #5",
+      "fullDescription": "Live-action <cite>My Sister's Boyfriend</cite> film opens at #5",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/godzilla-minus-zero-falls-to-no.3-chiikawa-anime-film-to-no.4-in-japan/.244590",
+      "pubDate": "Thu, 10 Dec 2026 08:15:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.9/239467/bafkreieus7mvngxcunaow4evfcbc7skdfjw4wy5w4mmtqdxj6alchyvpie.webp",
+      "guid": "https://www.animenewsnetwork.com/cms/.244590"
+    },
+    {
+      "title": "Though I Am an Inept Villainess TV Anime Reveals New Opening Theme, More Cast, January 10 Debut for 2nd Part",
+      "description": "Kōsuke Toriumi, Kenichirō Matsuda, Toshiya Miyata join cast; 2nd part debuts on January 10",
+      "fullDescription": "Kōsuke Toriumi, Kenichirō Matsuda, Toshiya Miyata join cast; 2nd part debuts on January 10",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/though-i-am-an-inept-villainess-tv-anime-reveals-new-opening-theme-more-cast-january-10-debut-for-/.244653",
+      "pubDate": "Thu, 10 Dec 2026 07:14:01 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max550x550/cms/news.10/244653/ran.jfif.jpeg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244653"
+    },
+    {
+      "title": "Seven Sleeping Beauties Anime Casts Toshiki Kumagai",
+      "description": "Kumagai stars as prince Alec in 2027 anime",
+      "fullDescription": "Kumagai stars as prince Alec in 2027 anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/seven-sleeping-beauties-anime-casts-toshiki-kumagai/.244652",
+      "pubDate": "Thu, 10 Dec 2026 06:46:39 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244652/seven.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244652"
+    },
+    {
+      "title": "Nabe ni Tama wo Ukenagara Anime's New Video Reveals More Cast & Staff, Theme Songs, January 5 Debut",
+      "description": "Misaki Kuno, Hibiku Yamamura, Yume Matsumura, Yurika Hirayama join anime's cast",
+      "fullDescription": "Misaki Kuno, Hibiku Yamamura, Yume Matsumura, Yurika Hirayama join anime's cast",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/nabe-ni-tama-wo-ukenagara-anime-new-video-reveals-more-cast-and-staff-theme-songs-january-5-debut/.244651",
+      "pubDate": "Thu, 10 Dec 2026 06:22:57 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244651/nabe.png.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244651"
+    },
+    {
+      "title": "&#039;Futsutsuka na Akujo dewa Gozaimasu ga Part 2&#039; Reveals Additional Cast, Opening Theme, Main Promo",
+      "description": "The official website for Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den (Though I Am an Inept Villainess) television anime revealed additional cast, opening theme song, and the main promotional video for the Part 2 on Thursday. The second part, adapting Satsuki Nakamura&#039;s fant...",
+      "fullDescription": "The official website for Futsutsuka na Akujo dewa Gozaimasu ga: Suuguu Chouso Torikae Den (Though I Am an Inept Villainess) television anime revealed additional cast, opening theme song, and the main promotional video for the Part 2 on Thursday. The second part, adapting Satsuki Nakamura&#039;s fantasy romance light novel, is scheduled to premiere on the TV Tokyo network on January 10 at 11.45 p.m., followed by AT-X. Cast Rinki Ran: Kousuke Toriumi (Champignon no Majo) Eisen Kin: Kenichirou Mats...",
+      "link": "https://myanimelist.net/news/75040837?_location=rss",
+      "pubDate": "Thu, 10 Dec 2026 02:47:17 -0800",
+      "source": "MyAnimeList",
+      "category": "Newspaper",
+      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1796899349-78c7eda9cc1927978b662c3992deeac9.jpeg",
+      "guid": "https://myanimelist.net/news/75040837?_location=rss"
+    },
+    {
+      "title": "Pole Princess!!: Croix du Nord CG Theatrical Anime Reveals Trailer, More Cast",
+      "description": "Ruriko Noguchi voices new character Luchika Himeori",
+      "fullDescription": "Ruriko Noguchi voices new character Luchika Himeori",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/pole-princess-croix-du-nord-cg-theatrical-anime-reveals-trailer-more-cast/.244650",
+      "pubDate": "Thu, 10 Dec 2026 05:11:09 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244650/pole-princess.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244650"
+    },
+    {
+      "title": "&#039;Nabe ni Tama wo Ukenagara&#039; Reveals Additional Cast, Staff, Theme Songs, Main Promo",
+      "description": "The official website for the television anime adaptation of Juntarou Aoki and Shin Moriyama&#039;s Nabe ni Tama wo Ukenagara (Getting Shots on Frying Pan) manga revealed the additional cast, staff, theme songs, a key visual (pictured right), and the main promotional video on Thursday. The anime is s...",
+      "fullDescription": "The official website for the television anime adaptation of Juntarou Aoki and Shin Moriyama&#039;s Nabe ni Tama wo Ukenagara (Getting Shots on Frying Pan) manga revealed the additional cast, staff, theme songs, a key visual (pictured right), and the main promotional video on Thursday. The anime is scheduled to premiere on Nippon TV on January 6 at 1.29 a.m., followed by Yomiuri TV, BS Nippon TV, and AT-X. Cast Rob: Misaki Kuno (Black Torch) Rodrigo: Hibiku Yamamura (Otome Kaijuu Caram&eacute;li...",
+      "link": "https://myanimelist.net/news/75040710?_location=rss",
+      "pubDate": "Thu, 10 Dec 2026 01:33:54 -0800",
+      "source": "MyAnimeList",
+      "category": "Newspaper",
+      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1796895193-6cf8568e076c4c77b7bb5a00a0049172.jpeg",
+      "guid": "https://myanimelist.net/news/75040710?_location=rss"
+    },
+    {
+      "title": "Koma-Dori Mofmof Parade Stop-Motion Anime Reveals Promo Video, More Staff, January 10 Debut",
+      "description": "Anime to run for 2 consecutive cours",
+      "fullDescription": "Anime to run for 2 consecutive cours",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/koma-dori-mofmof-parade-stop-motion-anime-reveals-promo-video-more-staff-january-10-debut/.244648",
+      "pubDate": "Thu, 10 Dec 2026 04:12:10 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244648/mof.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244648"
+    },
+    {
+      "title": "Patlabor EZY Anime's 'File 3' Film Reveals Trailer",
+      "description": "3rd film containing final 2 episodes opens on March 5",
+      "fullDescription": "3rd film containing final 2 episodes opens on March 5",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/patlabor-ezy-anime-file-3-film-reveals-trailer/.244649",
+      "pubDate": "Thu, 10 Dec 2026 03:43:43 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244649/patlabor-ezy-3.jfif.jpeg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244649"
+    },
+    {
+      "title": "Midori Yūma's Maydare Tensei Monogatari Novels Get Anime Adaptation",
+      "description": "Remake of Yūma's original story Ore-tachi no Maō wa Kore kara da. launched in 2019",
+      "fullDescription": "Remake of Yūma's original story <cite>Ore-tachi no Maō wa Kore kara da.</cite> launched in 2019",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/midori-yuma-maydare-tensei-monogatari-novels-get-anime-adaptation/.244645",
+      "pubDate": "Thu, 10 Dec 2026 02:51:26 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244645/maydare.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244645"
+    },
     {
       "title": "&#039;30-sai made Doutei dato Mahoutsukai ni Nareru Rashii&#039; Creator Begins New Manga in January 2027",
       "description": "Yuu Toyota, the creator of 30-sai made Doutei dato Mahoutsukai ni Nareru Rashii (Cherry Magic! Thirty Years of Virginity Can Make You a Wizard?!), announced on X (formerly Twitter) on November 30 that their new manga, titled 40-sai de Motokare to Junai Suru Koto ni Nattan Da Ga (I&#039;m 40, and I&#...",
@@ -34,138 +166,6 @@
       "category": "Newspaper",
       "thumbnail": null,
       "guid": "https://www.animenewsnetwork.com/cms/.244639"
-    },
-    {
-      "title": "Tsumiki Ogami's Not-So-Ordinary Life Manga Gets TV Anime in 2027",
-      "description": "May Tachibana, Shūichirō Umeda star in Miyu Morishita's boy-meets-werewolf-girl comedy from A-1 Pictures",
-      "fullDescription": "May Tachibana, Shūichirō Umeda star in Miyu Morishita's boy-meets-werewolf-girl comedy from A-1 Pictures",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/tsumiki-ogami-not-so-ordinary-life-manga-gets-tv-anime-in-2027/.244638",
-      "pubDate": "Wed, 09 Dec 2026 20:14:34 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": null,
-      "guid": "https://www.animenewsnetwork.com/cms/.244638"
-    },
-    {
-      "title": "Strategic Lovers Manga Ends with 13th Volume",
-      "description": "Series debuted in 2021; 12th volume shipped on Wednesday",
-      "fullDescription": "Series debuted in 2021; 12th volume shipped on Wednesday",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/strategic-lovers-manga-ends-with-13th-volume/.244635",
-      "pubDate": "Wed, 09 Dec 2026 18:30:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max450x450/cms/news.7/207927/strategic-lovers.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244635"
-    },
-    {
-      "title": "Manga &#039;Ogami Tsumiki to Kinichijou.&#039; Receives TV Anime Adaptation in 2027",
-      "description": "Production company Aniplex opened an official website for a television anime adaptation of Miyu Morishita&#039;s Ogami Tsumiki to Kinichijou. (Tsumiki Ogami&#039;s Not-So-Ordinary Life) manga on Thursday, revealing the main cast, main staff, a teaser visual (pictured), a commemorative illustration b...",
-      "fullDescription": "Production company Aniplex opened an official website for a television anime adaptation of Miyu Morishita&#039;s Ogami Tsumiki to Kinichijou. (Tsumiki Ogami&#039;s Not-So-Ordinary Life) manga on Thursday, revealing the main cast, main staff, a teaser visual (pictured), a commemorative illustration by the author (pictured right), and a teaser promotional video. The anime series will premiere in 2027. Voice actors May Tachibana (Tetsuryou! Meet with Tetsudou Musume) and Shuuichirou Umeda (Make He...",
-      "link": "https://myanimelist.net/news/75039391?_location=rss",
-      "pubDate": "Wed, 09 Dec 2026 15:23:36 -0800",
-      "source": "MyAnimeList",
-      "category": "Newspaper",
-      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1796858422-9527b356cca4092897d1346ef176c883.jpeg",
-      "guid": "https://myanimelist.net/news/75039391?_location=rss"
-    },
-    {
-      "title": "Daiju Yanauchi Launches New Gaaaaaap!!! Manga",
-      "description": "Gaaaaaap!!! debuts on December 9",
-      "fullDescription": "<cite>Gaaaaaap!!!</cite> debuts on December 9",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/daiju-yanauchi-launches-new-gaaaaaap-manga/.244606",
-      "pubDate": "Wed, 09 Dec 2026 17:30:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244606/20261206085515.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244606"
-    },
-    {
-      "title": "J-Novel Club Announces Print Releases for The Oblivious Saint Can't Contain Her Power, Nia Liston, More Titles",
-      "description": "Also: A Wild Last Boss Appeared!, The Eternal Fool's Words of Wisdom",
-      "fullDescription": "Also: <cite>A Wild Last Boss Appeared!</cite>, <cite>The Eternal Fool's Words of Wisdom</cite>",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/j-novel-club-announces-print-releases-for-the-oblivious-saint-cant-contain-her-power-nia-liston-/.244629",
-      "pubDate": "Wed, 09 Dec 2026 16:30:34 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/244629/the-oblivious-saint-can-t-contain-her-power-manga-cover-vol.1-print.png.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244629"
-    },
-    {
-      "title": "Manga &#039;Yancha Gal no Anjou-san&#039; Gets Anime Adaptation",
-      "description": "Mangaka Yuuichi Katou&#039;s official X announced on Thursday that an anime adaptation of the Yancha Gal no Anjou-san (Anjo the Mischievous Gal) manga is in production. Katou began serializing the school romcom manga in Young King magazine in August 2017. Shounen Gahosha published the 17th volume on...",
-      "fullDescription": "Mangaka Yuuichi Katou&#039;s official X announced on Thursday that an anime adaptation of the Yancha Gal no Anjou-san (Anjo the Mischievous Gal) manga is in production. Katou began serializing the school romcom manga in Young King magazine in August 2017. Shounen Gahosha published the 17th volume on April 27, with the 18th volume releasing digitally on Thursday and physically on December 14. Orange Inc. licensed the manga in English in September 2024 and publishes the volumes through the emaqi m...",
-      "link": "https://myanimelist.net/news/75038780?_location=rss",
-      "pubDate": "Wed, 09 Dec 2026 12:38:43 -0800",
-      "source": "MyAnimeList",
-      "category": "Newspaper",
-      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1796848519-95f5ab4f668a01952ff11de11cc4c323.jpeg",
-      "guid": "https://myanimelist.net/news/75038780?_location=rss"
-    },
-    {
-      "title": "L'Alliance New York's Animation First 2027 Fest Screens U.S. Premiere of A New Dawn Anime Film on February 6",
-      "description": "Film screens subbed at Florence Gould Theater in New York",
-      "fullDescription": "Film screens subbed at Florence Gould Theater in New York",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/lalliance-new-york-animation-first-2027-fest-screens-u.s-premiere-of-a-new-dawn-anime-film-on-/.244630",
-      "pubDate": "Wed, 09 Dec 2026 13:00:21 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.8/229800/hanarokusho_kv.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244630"
-    },
-    {
-      "title": "Magic Knight Rayearth Anime's 2nd Part Airs on January 6",
-      "description": "1st part ended with 10th episode on Wednesday",
-      "fullDescription": "1st part ended with 10th episode on Wednesday",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/magic-knight-rayearth-anime-2nd-part-airs-on-january-6/.244626",
-      "pubDate": "Wed, 09 Dec 2026 12:01:38 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244626/magic-knight-rayearth-cours-2.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244626"
-    },
-    {
-      "title": "The Fable Season 2 Anime's Main Trailer Reveals Opening Theme Song",
-      "description": "Reol performs \"NOIR\" for January 9 series",
-      "fullDescription": "Reol performs \"NOIR\" for January 9 series",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/the-fable-season-2-anime-main-trailer-reveals-opening-theme-song/.244616",
-      "pubDate": "Wed, 09 Dec 2026 10:02:59 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/242788/fable-s2-visual.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244616"
-    },
-    {
-      "title": "Live-Action Sonic the Hedgehog 4 Film's Trailer Introduces Amy, Metal Sonic",
-      "description": "Film opens on March 19",
-      "fullDescription": "Film opens on March 19",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/live-action-sonic-the-hedgehog-4-film-trailer-introduces-amy-metal-sonic/.244623",
-      "pubDate": "Wed, 09 Dec 2026 09:59:41 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": null,
-      "guid": "https://www.animenewsnetwork.com/cms/.244623"
-    },
-    {
-      "title": "The Apothecary Diaries: The Late Lady's Treasure Film Screens in N. America on March 26",
-      "description": "English-subbed trailer streamed",
-      "fullDescription": "English-subbed trailer streamed",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/the-apothecary-diaries-the-late-lady-treasure-film-screens-in-n-america-on-march-26/.244624",
-      "pubDate": "Wed, 09 Dec 2026 09:49:10 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.9/239226/the-apothecary-diaries-movie.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244624"
-    },
-    {
-      "title": "Golden Kamuy Anime's Final Arc to Play in Japanese Theaters on March 26 Before TV Airing",
-      "description": "Also: Hirofumi Nojima temporarily replaces Kentarō Itō as Yoshitake Shiraishi",
-      "fullDescription": "Also: Hirofumi Nojima temporarily replaces Kentarō Itō as Yoshitake Shiraishi",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/golden-kamuy-anime-final-arc-to-play-in-japanese-theaters-on-march-26-before-tv-airing/.244621",
-      "pubDate": "Wed, 09 Dec 2026 07:08:31 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244621/kamuy2.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244621"
     }
   ],
   "total": 15
