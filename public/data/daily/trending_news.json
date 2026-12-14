@@ -1,7 +1,95 @@
 {
-  "version": 1797151367399,
-  "fetchedAt": "2026-12-13T08:42:47.399Z",
+  "version": 1797207151946,
+  "fetchedAt": "2026-12-14T00:12:31.946Z",
   "news": [
+    {
+      "title": "&#039;Zeikin de Katta Hon&#039; Reveals Main Cast, Staff, Teaser Promo, Spring 2027 Debut",
+      "description": "Production company NBCUniversal Entertainment Japan opened an official website for the Zeikin de Katta Hon (Books Bought with Tax) television anime on Monday, revealing the main cast, staff, teaser visual (pictured), and teaser promotional video. The anime series adapting Zuino and Kei Keiyama&#039;...",
+      "fullDescription": "Production company NBCUniversal Entertainment Japan opened an official website for the Zeikin de Katta Hon (Books Bought with Tax) television anime on Monday, revealing the main cast, staff, teaser visual (pictured), and teaser promotional video. The anime series adapting Zuino and Kei Keiyama&#039;s slice of life workplace manga is scheduled to premiere on TV Tokyo and BS Nippon in April 2027. It will also be streamed on Netflix and other platforms. Cast Kiichi Ishidaira: KENN (Cyberpunk: Edger...",
+      "link": "https://myanimelist.net/news/75052059?_location=rss",
+      "pubDate": "Sun, 13 Dec 2026 07:28:49 -0800",
+      "source": "MyAnimeList",
+      "category": "Newspaper",
+      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797175514-0785a201f0994cf8f01dadf8a1ed67d5.jpeg",
+      "guid": "https://myanimelist.net/news/75052059?_location=rss"
+    },
+    {
+      "title": "Manga &#039;Exorcist no Kiyoshi-kun&#039; Gets TV Anime",
+      "description": "Production company TOHO animation announced a television anime adaptation of Shouichi Usui&#039;s Exorcist no Kiyoshi-kun (Ultimate Exorcist Kiyoshi) manga on Monday, revealing an announcement visual (pictured). Usui initially drew the action fantasy manga as a one shot in Weekly Shounen Jump in Mar...",
+      "fullDescription": "Production company TOHO animation announced a television anime adaptation of Shouichi Usui&#039;s Exorcist no Kiyoshi-kun (Ultimate Exorcist Kiyoshi) manga on Monday, revealing an announcement visual (pictured). Usui initially drew the action fantasy manga as a one shot in Weekly Shounen Jump in March 2022. A full serialization began in the same magazine in June 2024. Shueisha published the tenth volume on October 2. The series is simulpublished in English through both the Manga Plus and VIZ Med...",
+      "link": "https://myanimelist.net/news/75052038?_location=rss",
+      "pubDate": "Sun, 13 Dec 2026 07:21:20 -0800",
+      "source": "MyAnimeList",
+      "category": "Newspaper",
+      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797175235-f8ac4f5455e54f22b28a567efb09473e.jpeg",
+      "guid": "https://myanimelist.net/news/75052038?_location=rss"
+    },
+    {
+      "title": "Red Cat Ramen Anime Season 2 Casts Show Hayami, Shiori Izawa",
+      "description": "Hayami voices Ushimitsumaru, Izawa voices Tetra in January 10 anime",
+      "fullDescription": "Hayami voices Ushimitsumaru, Izawa voices Tetra in January 10 anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743",
+      "pubDate": "Sun, 13 Dec 2026 10:05:11 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244743/ramen1.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244743"
+    },
+    {
+      "title": "Shoichi Usui's Ultimate Exorcist Kiyoshi Manga Gets TV Anime",
+      "description": "Manga about strongest exorcist who is afraid of fighting demons launched in June 2024",
+      "fullDescription": "Manga about strongest exorcist who is afraid of fighting demons launched in June 2024",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
+      "pubDate": "Sun, 13 Dec 2026 10:03:39 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/244733/kiyoshi.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244733"
+    },
+    {
+      "title": "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation",
+      "description": "Monaga Iwazu draws manga launching on December 25",
+      "fullDescription": "Monaga Iwazu draws manga launching on December 25",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+      "pubDate": "Sun, 13 Dec 2026 06:15:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/244739/senmanjo.webp",
+      "guid": "https://www.animenewsnetwork.com/cms/.244739"
+    },
+    {
+      "title": "&#039;Ramen Akaneko 2nd Season&#039; Reveals Additional Cast Pair",
+      "description": "The official website for the Ramen Akaneko (Red Cat Ramen) anime revealed additional cast pair for the 2nd Season on Sunday. The second season adapting Angyaman&#039;s comdey manga will premiere on January 10 at 5.30 p.m. on TV Tokyo Network, followed by BS11, AT-X, IBC Iwate Broadcasting, and TV Ko...",
+      "fullDescription": "The official website for the Ramen Akaneko (Red Cat Ramen) anime revealed additional cast pair for the 2nd Season on Sunday. The second season adapting Angyaman&#039;s comdey manga will premiere on January 10 at 5.30 p.m. on TV Tokyo Network, followed by BS11, AT-X, IBC Iwate Broadcasting, and TV Kochi. Voice actors Show Hayami (Otome Game Sekai wa Mob ni Kibishii Sekai) and Shiori Izawa (Yani Neko) are joining the cast as Ushimitsumaru and Tetra, respectively. Hisatoshi Shimizu (Taisou Zamurai...",
+      "link": "https://myanimelist.net/news/75051511?_location=rss",
+      "pubDate": "Sun, 13 Dec 2026 01:58:26 -0800",
+      "source": "MyAnimeList",
+      "category": "Newspaper",
+      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797155819-00cc159d88230d39a6319e03ec0a1fce.jpeg",
+      "guid": "https://myanimelist.net/news/75051511?_location=rss"
+    },
+    {
+      "title": "A Girl & Her Guard Dog Manga Resumes on January 13",
+      "description": "Manga went on hiatus in December 2023",
+      "fullDescription": "Manga went on hiatus in December 2023",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736",
+      "pubDate": "Sun, 13 Dec 2026 04:15:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/244736/guard.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244736"
+    },
+    {
+      "title": "&#039;Matsurika Kanriden&#039; Reveals Supporting Cast Pair, Ending Theme, Second Promo",
+      "description": "The official website for the television anime adaptation of Rinne Ishida&#039;s Matsurika Kanriden (The Legend of Bureaucrat Matsurika) light novel announced the supporting cast pair, key visual (pictured), ending theme, and second promotional video on Sunday. The anime series is scheduled to premie...",
+      "fullDescription": "The official website for the television anime adaptation of Rinne Ishida&#039;s Matsurika Kanriden (The Legend of Bureaucrat Matsurika) light novel announced the supporting cast pair, key visual (pictured), ending theme, and second promotional video on Sunday. The anime series is scheduled to premiere on Tokyo MX on January 5 at 11 p.m., followed by MBS, TV Aichi, AT-X, and BS11. Voice actors Atsushi Tamaru (Nippon Sangoku) and Youko Hikasa (Super no Ura de Yani Suu Futari) are joining in the an...",
+      "link": "https://myanimelist.net/news/75051384?_location=rss",
+      "pubDate": "Sun, 13 Dec 2026 00:50:15 -0800",
+      "source": "MyAnimeList",
+      "category": "Newspaper",
+      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797151853-cbbb67a9462c01d1d12831376bd737f5.jpeg",
+      "guid": "https://myanimelist.net/news/75051384?_location=rss"
+    },
     {
       "title": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
       "description": "Asaka performs ending theme",
@@ -78,94 +166,6 @@
       "category": "Newspaper",
       "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797056655-398c1420a5f0a55834389af0b006f21e.jpeg",
       "guid": "https://myanimelist.net/news/75047425?_location=rss"
-    },
-    {
-      "title": "The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut",
-      "description": "Miharu Hanai, Anji Iwata, Kujira, Rikako Aikawa, Ken Narita join cast",
-      "fullDescription": "Miharu Hanai, Anji Iwata, Kujira, Rikako Aikawa, Ken Narita join cast",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
-      "pubDate": "Sat, 12 Dec 2026 06:34:05 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244253/kururuka.jfif.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244718"
-    },
-    {
-      "title": "&#039;Neko to Ryuu 2nd Season&#039; Unveils Additional Cast, Ending Theme, Second Promo",
-      "description": "The official website for the Neko to Ryuu (The Cat and the Dragon) television anime unveiled additional cast, ending theme song, and the second promotional video for the Season 2 on Friday. The second season adapting Amara&#039;s fantasy light novel will premiere on January 9 at 9.00 p.m. on Tokyo M...",
-      "fullDescription": "The official website for the Neko to Ryuu (The Cat and the Dragon) television anime unveiled additional cast, ending theme song, and the second promotional video for the Season 2 on Friday. The second season adapting Amara&#039;s fantasy light novel will premiere on January 9 at 9.00 p.m. on Tokyo MX, followed by BS NTV, Youmuri Television and AT-X. Cast Mirara: Miharu Hanai (Uma Musume: Pretty Derby Season 2) Gartz: Anji Iwata (Seihantai na Kimi to Boku) Hire: Kujira (Tenmaku no Jaadugar) Koura...",
-      "link": "https://myanimelist.net/news/75047797?_location=rss",
-      "pubDate": "Sat, 12 Dec 2026 02:53:35 -0800",
-      "source": "MyAnimeList",
-      "category": "Newspaper",
-      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797072660-c90ec44acd196c1e59d7697865dfd3c8.jpeg",
-      "guid": "https://myanimelist.net/news/75047797?_location=rss"
-    },
-    {
-      "title": "2027 Crayon Shin-chan Film's Teaser Reveals Title, Magical World Setting, Summer Debut",
-      "description": "Shinobu Sasaki helms 34th 2D anime feature",
-      "fullDescription": "Shinobu Sasaki helms 34th 2D anime feature",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
-      "pubDate": "Sat, 12 Dec 2026 05:33:48 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": null,
-      "guid": "https://www.animenewsnetwork.com/cms/.244717"
-    },
-    {
-      "title": "The Unwanted Undead Adventurer TV Anime's 2nd Season Debuts in April 2027",
-      "description": "Visual, recap video unveiled",
-      "fullDescription": "Visual, recap video unveiled",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
-      "pubDate": "Sat, 12 Dec 2026 04:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244706/unwanted-undead-adventure-teaser-visual-season-2.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244706"
-    },
-    {
-      "title": "&#039;Kono Manga ga Sugoi!&#039; 2027 Rankings Revealed",
-      "description": "The Kono Manga ga Sugoi! (This Manga is Amazing!) magazine has revealed its annual manga rankings for 2027. This list includes the 20 most popular manga titles among the male and female audience as polled by its readers. Male Readers&#039; Top 20 &ensp;1. 999-goushitsu &ensp;2. Hitoner &ensp;3. Wave...",
-      "fullDescription": "The Kono Manga ga Sugoi! (This Manga is Amazing!) magazine has revealed its annual manga rankings for 2027. This list includes the 20 most popular manga titles among the male and female audience as polled by its readers. Male Readers&#039; Top 20 &ensp;1. 999-goushitsu &ensp;2. Hitoner &ensp;3. Wavers &ensp;4. Kanrekihime &ensp;5. Susume! Hakubishin &ensp;6. Maryoku Kare no Dark Elf &ensp;7. Jikan Chouyakushiki Kanzen Murekka Tensou Souchi &ensp;8. Someone Hertz &ensp;9. Madoi no Ikimono: Ginga...",
-      "link": "https://myanimelist.net/news/75047616?_location=rss",
-      "pubDate": "Sat, 12 Dec 2026 00:48:30 -0800",
-      "source": "MyAnimeList",
-      "category": "Newspaper",
-      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797065152-4e93c24ce1b97b09fcab6e337596f703.jpeg",
-      "guid": "https://myanimelist.net/news/75047616?_location=rss"
-    },
-    {
-      "title": "Yaiba: Samurai Legend Season 2 Anime Reveals Main Promo Video, Ending Theme Artists",
-      "description": "HoneyWorks meets Pekora Usada performs ending theme for series debuting on January 9",
-      "fullDescription": "HoneyWorks meets Pekora Usada performs ending theme for series debuting on January 9",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716",
-      "pubDate": "Sat, 12 Dec 2026 02:58:10 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.9/241967/yaiba-s2-kv.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244716"
-    },
-    {
-      "title": "&#039;Biohazard: Fragments&#039; Anthology Announced for 2027",
-      "description": "Video game company Capcom announced at The Game Awards 2026 a new anthology series titled Biohazard: Fragments (Resident Evil: Fragments) on Thursday, revealing an announcement visual (pictured above) and announcement promo. The anime will premiere in 2027. Staff Episode 0: Genesis Director: Jakub J...",
-      "fullDescription": "Video game company Capcom announced at The Game Awards 2026 a new anthology series titled Biohazard: Fragments (Resident Evil: Fragments) on Thursday, revealing an announcement visual (pictured above) and announcement promo. The anime will premiere in 2027. Staff Episode 0: Genesis Director: Jakub Jablonski Studio: Platige Episode 1: Bravo Team Director: Philippe Guyenne, Aymeric Kevin (Ping Pong the Animation art director) Studio: Sun Creature Episode 2: Two To Tango Director: Ryoutarou Makiha...",
-      "link": "https://myanimelist.net/news/75046665?_location=rss",
-      "pubDate": "Fri, 11 Dec 2026 18:38:07 -0800",
-      "source": "MyAnimeList",
-      "category": "Newspaper",
-      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797042957-231cc6e264c6fca3e96e231fb7cc56b5.jpeg",
-      "guid": "https://myanimelist.net/news/75046665?_location=rss"
-    },
-    {
-      "title": "North American Anime, Manga Releases, December 6-12",
-      "description": "Hero Without a Class: Who Even Needs Skills?!, Campfire Cooking in Another World with My Absurd Skill Season 2 anime; Break Blade, Yakuza vs. Cat manga ship",
-      "fullDescription": "<cite>Hero Without a Class: Who Even Needs Skills?!, Campfire Cooking in Another World with My Absurd Skill Season 2</cite> anime; <cite>Break Blade, Yakuza vs. Cat</cite> manga ship",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568",
-      "pubDate": "Fri, 11 Dec 2026 17:30:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": null,
-      "guid": "https://www.animenewsnetwork.com/cms/.244568"
     }
   ],
   "total": 15
