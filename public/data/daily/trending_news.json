@@ -1,7 +1,84 @@
 {
-  "version": 1797437783791,
-  "fetchedAt": "2026-12-16T16:16:23.791Z",
+  "version": 1797462803853,
+  "fetchedAt": "2026-12-16T23:13:23.853Z",
   "news": [
+    {
+      "title": "Taiyo Matsumoto Launches New Mukashi no Hanashi Manga",
+      "description": "Mukashi no Hanashi Series: Ai no Eigatachi launched on December 11",
+      "fullDescription": "<cite>Mukashi no Hanashi Series: Ai no Eigatachi</cite> launched on December 11",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872",
+      "pubDate": "Wed, 16 Dec 2026 18:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244872/sup01-mukashi-20261211.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244872"
+    },
+    {
+      "title": "Shield Hero Creator Yusagi Aneko Launches New Manga",
+      "description": "Artists Ena Shirakaba, Butakara work on Gacha kara Hajimeru Gendai Dungeon manga",
+      "fullDescription": "Artists Ena Shirakaba, Butakara work on <cite>Gacha kara Hajimeru Gendai Dungeon</cite> manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849",
+      "pubDate": "Wed, 16 Dec 2026 17:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/244849/gachakarahajimeru.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244849"
+    },
+    {
+      "title": "Chama Launches New Manga Based on Shinkoshoto's Light Novels",
+      "description": "Manga adaptation of Tsuihōsareta Saikyō Kenja wa Jibun ga Saikyō da to Kizukanai launched on Tuesday",
+      "fullDescription": "Manga adaptation of <cite>Tsuihōsareta Saikyō Kenja wa Jibun ga Saikyō da to Kizukanai</cite> launched on Tuesday",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/chama-launches-new-manga-based-on-shinkoshoto-light-novels/.244871",
+      "pubDate": "Wed, 16 Dec 2026 16:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244871/hzfnc3xbaaakpxf.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244871"
+    },
+    {
+      "title": "Koei Tecmo Announces Romance of the Three Kingdoms 15 Game",
+      "description": "Game announced to commemorate franchise's 40th anniversary",
+      "fullDescription": "Game announced to commemorate franchise's 40th anniversary",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/koei-tecmo-announces-romance-of-the-three-kingdoms-15-game/.244852",
+      "pubDate": "Wed, 16 Dec 2026 15:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": null,
+      "guid": "https://www.animenewsnetwork.com/cms/.244852"
+    },
+    {
+      "title": "K Manga Adds Aging Villainess Seeks Precious Grandchild Manga",
+      "description": "Reach Asō's series debuted on April 3",
+      "fullDescription": "Reach Asō's series debuted on April 3",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/k-manga-adds-aging-villainess-seeks-precious-grandchild-manga/.244842",
+      "pubDate": "Wed, 16 Dec 2026 14:30:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244842/hzk5h-xbiaazl-y.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244842"
+    },
+    {
+      "title": "Author Haruka Kaburagi Dies",
+      "description": "Kaburagi's Majingoroshi no Kikan Yūsha, Gendai Dungeon demo Musō-suru novel series will end",
+      "fullDescription": "Kaburagi's <cite>Majingoroshi no Kikan Yūsha, Gendai Dungeon demo Musō-suru</cite> novel series will end",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/author-haruka-kaburagi-dies/.244868",
+      "pubDate": "Wed, 16 Dec 2026 13:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/244868/majingoroshi-no-kikan-y-sha-gendai-dungeon-demo-mus-suru.webp",
+      "guid": "https://www.animenewsnetwork.com/cms/.244868"
+    },
+    {
+      "title": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut",
+      "description": "Yūki Kuwahara joins anime's cast as Alice Tilake",
+      "fullDescription": "Yūki Kuwahara joins anime's cast as Alice Tilake",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/the-greatest-magicmaster-retirement-plan-anime-1st-trailer-reveals-new-cast-member-april-2027-debut/.244861",
+      "pubDate": "Wed, 16 Dec 2026 11:25:29 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244861/retire.webp",
+      "guid": "https://www.animenewsnetwork.com/cms/.244861"
+    },
     {
       "title": "Manga &#039;Midori no Makibao&#039; Gets New Anime for Spring 2027",
       "description": "A new anime series for Tsunomaru&#039;s Midori no Makibao (Green Meadow King) was announced on Wednesday, revealing a 30th Anniversary visual. The new anime series is scheduled to premiere in Spring 2027. Tsunomaru serialized the comedy sports manga in Weekly Shounen Jump magazine from November 1994...",
@@ -12,6 +89,28 @@
       "category": "Newspaper",
       "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797436997-7ed8fd4de83ebc9284ab5e7f4ba6a508.jpeg",
       "guid": "https://myanimelist.net/news/75061644?_location=rss"
+    },
+    {
+      "title": "Ochikobore Eishi Minarai no Shōnen. (Jitsu wa) Saikyō Saiaku no Ansatsusha. Light Novel Has Anime in the Works",
+      "description": "Author Masai launched story in 2019; Yū Mitsukoe's manga adaptation launched in 2023",
+      "fullDescription": "Author Masai launched story in 2019; Yū Mitsukoe's manga adaptation launched in 2023",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/ochikobore-eishi-minarai-no-shonen-saikyo-saiaku-no-ansatsusha-light-novel-has-anime-in-the-works/.244860",
+      "pubDate": "Wed, 16 Dec 2026 10:50:37 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244860/ochi.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244860"
+    },
+    {
+      "title": "Midori no Makibao Gets New Anime Project in Spring 2027",
+      "description": "New project commemorates anime's 30th anniversary",
+      "fullDescription": "New project commemorates anime's 30th anniversary",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/midori-no-makibao-gets-new-anime-project-in-spring-2027/.244863",
+      "pubDate": "Wed, 16 Dec 2026 10:28:58 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244863/makibao.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.244863"
     },
     {
       "title": "Manga &#039;Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.&#039; Gets Anime Adaptation",
@@ -26,8 +125,8 @@
     },
     {
       "title": "&#039;Code Geass: Hoshi Oi no Aspal&#039; Reveals Additional Cast, First Promo",
-      "description": "The official website for the Code Geass: Hoshi Oi no Aspal (Code Geass: Star Chaser Aspal) new anime series revealed additional cast and the first promotional video on Wednesday. The anime is scheduled to premiere in 2027, with advance screenings beginning in March 2027. Cast Heracluis: Takuya Satou...",
-      "fullDescription": "The official website for the Code Geass: Hoshi Oi no Aspal (Code Geass: Star Chaser Aspal) new anime series revealed additional cast and the first promotional video on Wednesday. The anime is scheduled to premiere in 2027, with advance screenings beginning in March 2027. Cast Heracluis: Takuya Satou (Katsugeki/Touken Ranbu) Hilda: Minami Tanaka (Make Heroine ga Oosugiru!) Nestor: Taito Ban (Kowloon Generic Romance) Ilnarios: Kenyuu Horiuchi (Fate/strange Fake) Connon: Yuuya Uchida (Chainsaw Man)...",
+      "description": "The official website for the Code Geass: Hoshi Oi no Aspal (Code Geass: Star Chaser Aspal) new anime series revealed additional cast and the first promotional video on Wednesday. The anime is scheduled to screen episodes in theaters beginning from March 2027, with advance screenings beginning in Jan...",
+      "fullDescription": "The official website for the Code Geass: Hoshi Oi no Aspal (Code Geass: Star Chaser Aspal) new anime series revealed additional cast and the first promotional video on Wednesday. The anime is scheduled to screen episodes in theaters beginning from March 2027, with advance screenings beginning in January 2027. Cast Heracluis: Takuya Satou (Katsugeki/Touken Ranbu) Hilda: Minami Tanaka (Make Heroine ga Oosugiru!) Nestor: Taito Ban (Kowloon Generic Romance) Ilnarios: Kenyuu Horiuchi (Fate/strange Fa...",
       "link": "https://myanimelist.net/news/75061028?_location=rss",
       "pubDate": "Wed, 16 Dec 2026 01:31:16 -0800",
       "source": "MyAnimeList",
@@ -67,105 +166,6 @@
       "category": "Newspaper",
       "thumbnail": null,
       "guid": "https://www.animenewsnetwork.com/cms/.244826"
-    },
-    {
-      "title": "FUNA's I Shall Survive Using Potions! Light Novels to End in 14th Volume",
-      "description": "14th volume to ship on December 25",
-      "fullDescription": "14th volume to ship on December 25",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/funa-i-shall-survive-using-potions-light-novels-to-end-in-14th-volume/.244847",
-      "pubDate": "Tue, 15 Dec 2026 21:10:48 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/244847/ishallsurviveusingpotions-novel-engvol01.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244847"
-    },
-    {
-      "title": "Make a Girl Manga Ends, With Final Volume Offered Digital-Only",
-      "description": "Manga ended on September 25, with 3rd volume offered on December 24",
-      "fullDescription": "Manga ended on September 25, with 3rd volume offered on December 24",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/make-a-girl-manga-ends-with-final-volume-offered-digital-only/.244844",
-      "pubDate": "Tue, 15 Dec 2026 21:03:48 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/244844/makeagirl-mangavol01.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244844"
-    },
-    {
-      "title": "Not a Serious Relationship Live-Action Series Reveals Main Visual, Additional Cast",
-      "description": "Marin, Ryota Nagano, Yasushi Fuchikami, more join cast of January 6 series",
-      "fullDescription": "Marin, Ryota Nagano, Yasushi Fuchikami, more join cast of January 6 series",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/not-a-serious-relationship-live-action-series-reveals-main-visual-additional-cast/.244804",
-      "pubDate": "Tue, 15 Dec 2026 21:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244804/oretsuki.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244804"
-    },
-    {
-      "title": "Nippon Sangoku Manga Resumes After 6-Month Hiatus",
-      "description": "Manga creator Ikka Matsuki was recovering from steroid withdrawal syndrome",
-      "fullDescription": "Manga creator Ikka Matsuki was recovering from steroid withdrawal syndrome",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/nippon-sangoku-manga-resumes-after-6-month-hiatus/.244843",
-      "pubDate": "Tue, 15 Dec 2026 20:42:48 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.9/238121/nippon.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244843"
-    },
-    {
-      "title": "Crow Hill: Don't Be Shy BL Manga Gets Live-Action Series in February",
-      "description": "Yūga, Kō Kurasu star in series",
-      "fullDescription": "Yūga, Kō Kurasu star in series",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/crow-hill-dont-be-shy-bl-manga-gets-live-action-series-in-february/.244791",
-      "pubDate": "Tue, 15 Dec 2026 20:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244791/crowhill.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244791"
-    },
-    {
-      "title": "Viz Media Licenses Oreco Tachibana's The Warrior Maiden and the Thunder Emperor Manga",
-      "description": "First 2 chapters available in English",
-      "fullDescription": "First 2 chapters available in English",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/viz-media-licenses-oreco-tachibana-the-warrior-maiden-and-the-thunder-emperor-manga/.244787",
-      "pubDate": "Tue, 15 Dec 2026 19:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244787/hzdh9-ew8aacgh8.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244787"
-    },
-    {
-      "title": "OceanVeil Streams English Dub for My Girlfriend's Friend Anime",
-      "description": "Adam Curley, Alexandria Loverro, Sneha Kumar star in dub on December 18",
-      "fullDescription": "Adam Curley, Alexandria Loverro, Sneha Kumar star in dub on December 18",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/oceanveil-streams-english-dub-for-my-girlfriend-friend-anime/.244789",
-      "pubDate": "Tue, 15 Dec 2026 18:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/242374/friend.png.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244789"
-    },
-    {
-      "title": "Jump Super Battle Manga Award Launches with Sakamoto Days, Bleach, My Hero Academia, Black Clover, Jujutsu Kaisen Creators",
-      "description": "Yūto Suzuki, Tite Kubo, Kohei Horikoshi, Yūki Tabata, Gege Akutami judge contest with publication/money as prizes",
-      "fullDescription": "Yūto Suzuki, Tite Kubo, Kohei Horikoshi, Yūki Tabata, Gege Akutami judge contest with publication/money as prizes",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/jump-super-battle-manga-award-launches-with-sakamoto-days-bleach-my-hero-academia-black-clover-/.244825",
-      "pubDate": "Tue, 15 Dec 2026 17:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/244825/jump-super-battle-award.png.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.244825"
-    },
-    {
-      "title": "Crunchyroll Announces Release Schedule for Winter 2027 Season",
-      "description": "The Guy She Was Interested In Wasn't a Guy at All, Sekiro: No Defeat, Mashle: Magic and Muscles Season 3, more anime",
-      "fullDescription": "<cite>The Guy She Was Interested In Wasn't a Guy at All</cite>, <cite>Sekiro: No Defeat</cite>, <cite>Mashle: Magic and Muscles Season 3</cite>, more anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-15/crunchyroll-announces-release-schedule-for-winter-2027-season/.244816",
-      "pubDate": "Tue, 15 Dec 2026 14:38:37 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": null,
-      "guid": "https://www.animenewsnetwork.com/cms/.244816"
     }
   ],
   "total": 15
