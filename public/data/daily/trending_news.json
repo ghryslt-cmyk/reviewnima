@@ -1,7 +1,18 @@
 {
-  "version": 1797755121237,
-  "fetchedAt": "2026-12-20T08:25:21.237Z",
+  "version": 1797777948319,
+  "fetchedAt": "2026-12-20T14:45:48.319Z",
   "news": [
+    {
+      "title": "Manga &#039;Egao no Taenai Shokuba desu.&#039;, &#039;Amayo no Tsuki&#039; Enter Hiatus",
+      "description": "The official X (formerly Twitter) account for Kuzushiro&rsquo;s Egao no Taenai Shokuba desu. (A Mangaka&#039;s Weirdly Wonderful Workplace) and Amayo no Tsuki (The Moon on a Rainy Night) announced that both manga will be going on hiatus due to the author&#039;s poor health. The statement confirmed t...",
+      "fullDescription": "The official X (formerly Twitter) account for Kuzushiro&rsquo;s Egao no Taenai Shokuba desu. (A Mangaka&#039;s Weirdly Wonderful Workplace) and Amayo no Tsuki (The Moon on a Rainy Night) announced that both manga will be going on hiatus due to the author&#039;s poor health. The statement confirmed that serialization of both titles will be suspended for the time being, with plans to resume around February 2027. The details regarding its return schedule will be announced through the official X ac...",
+      "link": "https://myanimelist.net/news/75072839?_location=rss",
+      "pubDate": "Sun, 20 Dec 2026 01:49:57 -0800",
+      "source": "MyAnimeList",
+      "category": "Newspaper",
+      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797760062-93e1c096ab8849b4037cdbeb7d6a01d2.jpeg",
+      "guid": "https://myanimelist.net/news/75072839?_location=rss"
+    },
     {
       "title": "&#039;Dark Gathering: Kyoto - Shiigyaku Kikyou-hen&#039; Reveals Additional Cast, Staff, Teaser Promo for Summer 2027",
       "description": "The Dark Gathering Jump Studio stage revealed additional cast, staff, and a teaser promo for the second season on Sunday. The new season, subtitled Kyoto - Shiigyaku Kikyou-hen (Kyoto Operation Bellflower Regicide Arc), will premiere in Summer 2027. Voice actor Akira Ishida (Yomi no Tsugai) is joini...",
@@ -155,17 +166,6 @@
       "category": "Newspaper",
       "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797610985-5d07074c7eb47d1486aac8c91812d95e.jpeg",
       "guid": "https://myanimelist.net/news/75067521?_location=rss"
-    },
-    {
-      "title": "&#039;7-nin no Nemurihime&#039; Reveals Additional Cast, Staff, Teaser Promo",
-      "description": "The official website for the television anime adaptation of Lee Fiok&#039;s 7-nin no Nemurihime (Seven Sleeping Beauties) revealed additional cast, staff and the teaser promotional video on Friday. The anime is scheduled to premiere in April 2027 on TV Tokyo and other stations. Voice actor Mamiko No...",
-      "fullDescription": "The official website for the television anime adaptation of Lee Fiok&#039;s 7-nin no Nemurihime (Seven Sleeping Beauties) revealed additional cast, staff and the teaser promotional video on Friday. The anime is scheduled to premiere in April 2027 on TV Tokyo and other stations. Voice actor Mamiko Noto (Sakamoto Days) is joining the cast as Lucia. Staff Assistant Director: Hotaka Kuramoto (Silent Witch: Chinmoku no Majo no Kakushigoto episode director) Cheif Animation Director: Miyabi Ozeki (Cla...",
-      "link": "https://myanimelist.net/news/75067044?_location=rss",
-      "pubDate": "Fri, 18 Dec 2026 03:42:45 -0800",
-      "source": "MyAnimeList",
-      "category": "Newspaper",
-      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797593965-ff724fe08dcc8d6d09887bbab127b8cf.jpeg",
-      "guid": "https://myanimelist.net/news/75067044?_location=rss"
     }
   ],
   "total": 15
