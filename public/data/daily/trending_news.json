@@ -1,7 +1,18 @@
 {
-  "version": 1797898844361,
-  "fetchedAt": "2026-12-22T00:20:44.361Z",
+  "version": 1797922706381,
+  "fetchedAt": "2026-12-22T06:58:26.381Z",
   "news": [
+    {
+      "title": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends",
+      "description": "Final volume ships on February 18",
+      "fullDescription": "Final volume ships on February 18",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066",
+      "pubDate": "Mon, 21 Dec 2026 20:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/245066/71yzzgeetql.sl1200.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245066"
+    },
     {
       "title": "The Moon on a Rainy Night, A Mangaka's Weirdly Wonderful Workplace Manga Both Go on Hiatus Due to Author Kuzushiro's Health",
       "description": "Both manga planned to resume in February",
@@ -155,17 +166,6 @@
       "category": "Newspaper",
       "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245053/20261218135539-2435780-1199-900.jfif.jpeg",
       "guid": "https://www.animenewsnetwork.com/cms/.245053"
-    },
-    {
-      "title": "New &#039;Magic Knight Rayearth&#039; TV Anime Unveils Supporting Cast, Main Promo, Theme Songs for Second Cour",
-      "description": "The official website for the new Magic Knight Rayearth (Mahou Kishi Rayearth) television anime revealed the supporting cast, theme songs, a key visual (pictured right), and the main promotional video for its second cour on Monday. The second cour will begin on January 6, 2027 at 11.45 p.m. on TV Asa...",
-      "fullDescription": "The official website for the new Magic Knight Rayearth (Mahou Kishi Rayearth) television anime revealed the supporting cast, theme songs, a key visual (pictured right), and the main promotional video for its second cour on Monday. The second cour will begin on January 6, 2027 at 11.45 p.m. on TV Asahi&#039;s &quot;IMAnimation W&quot; programming block. Cast Eagle Vision: Simba Tsuchiya (Marriagetoxin) Asuka: Yuu Serizawa (Neko to Ryuu) Tarta, Tatra: Shizuka Itou (Ibitte Konai Gibo to Gishi) Pri...",
-      "link": "https://myanimelist.net/news/75076797?_location=rss",
-      "pubDate": "Mon, 21 Dec 2026 04:47:58 -0800",
-      "source": "MyAnimeList",
-      "category": "Newspaper",
-      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1797857229-3105a5864009173a6c45f338f0588907.jpeg",
-      "guid": "https://myanimelist.net/news/75076797?_location=rss"
     }
   ],
   "total": 15
