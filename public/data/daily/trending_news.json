@@ -1,12 +1,122 @@
 {
-  "version": 1798073813665,
-  "fetchedAt": "2026-12-24T00:56:53.665Z",
+  "version": 1798096641370,
+  "fetchedAt": "2026-12-24T07:17:21.370Z",
   "news": [
+    {
+      "title": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
+      "description": "Manga launches on December 27",
+      "fullDescription": "Manga launches on December 27",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
+      "pubDate": "Thu, 24 Dec 2026 01:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": null,
+      "guid": "https://www.animenewsnetwork.com/cms/.245113"
+    },
+    {
+      "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
+      "description": "Web shorts about normal high schoolers with paranormal powers launched in 2022",
+      "fullDescription": "Web shorts about normal high schoolers with paranormal powers launched in 2022",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
+      "pubDate": "Thu, 24 Dec 2026 00:20:40 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": null,
+      "guid": "https://www.animenewsnetwork.com/cms/.245194"
+    },
+    {
+      "title": "Fumika Minami's Kawaii Dōmei Manga Ends in 2 Chapters",
+      "description": "Manga about 2 girls finding shared love of cute things launched in June 2025",
+      "fullDescription": "Manga about 2 girls finding shared love of cute things launched in June 2025",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-24/fumika-minami-kawaii-domei-manga-ends-in-2-chapters/.245158",
+      "pubDate": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/245158/kawaiidoumei.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245158"
+    },
+    {
+      "title": "'Fall in Love, You False Angels' Anime Reveals April 2027 TV Debut",
+      "description": "New Christmas visual for anime also unveiled",
+      "fullDescription": "New Christmas visual for anime also unveiled",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/fall-in-love-you-false-angels-anime-reveals-april-2027-tv-debut/.245192",
+      "pubDate": "Wed, 23 Dec 2026 23:26:25 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245192/koiseyo-christmasvisual.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245192"
+    },
+    {
+      "title": "Shinigami-san wa Yomei Hantoshi Manga Gets TV Anime Next April",
+      "description": "Kurumiya's manga about god of death confronting her own impending end",
+      "fullDescription": "Kurumiya's manga about god of death confronting her own impending end",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/shinigami-san-wa-yomei-hantoshi-manga-gets-tv-anime-next-april/.245193",
+      "pubDate": "Wed, 23 Dec 2026 23:21:48 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245193/shinigami-visual.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245193"
+    },
+    {
+      "title": "I Was Sacrificed to a Vampire, But He Spoils Me Instead! Manga to End",
+      "description": "First part of final chapter posted on Monday",
+      "fullDescription": "First part of final chapter posted on Monday",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/i-was-sacrificed-to-a-vampire-but-he-spoils-me-instead-manga-to-end/.245141",
+      "pubDate": "Wed, 23 Dec 2026 23:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.9/241519/1065.png.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245141"
+    },
+    {
+      "title": "Hana Hasumi Launches Manga Adaptation of Takako Midori's Roze to Uso Novel",
+      "description": "Roze to Uso ~Daikirai na Kishi-sama wo Techigai de Otoshiteshimaimashita~ manga launched on Monday",
+      "fullDescription": "<cite>Roze to Uso ~Daikirai na Kishi-sama wo Techigai de Otoshiteshimaimashita~</cite> manga launched on Monday",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/hana-hasumi-launches-manga-adaptation-of-takako-midori-roze-to-uso-novel/.245142",
+      "pubDate": "Wed, 23 Dec 2026 22:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245142/roze.png.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245142"
+    },
+    {
+      "title": "Shiki Yamori, Nana Sorano Launch New Messhing App Manga",
+      "description": "Rom-com manga about foodie on matchmaking app debuts on December 28",
+      "fullDescription": "Rom-com manga about foodie on matchmaking app debuts on December 28",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/shiki-yamori-nana-sorano-launch-new-messhing-app-manga/.245140",
+      "pubDate": "Wed, 23 Dec 2026 21:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245140/hzq09r7biaejbjx.png.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245140"
+    },
+    {
+      "title": "Platinum Games Suspends Project G.G. Development",
+      "description": "Game project announced in 2020",
+      "fullDescription": "Game project announced in 2020",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/platinum-games-suspends-project-g.g-development/.245156",
+      "pubDate": "Wed, 23 Dec 2026 20:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/245156/platinum.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245156"
+    },
+    {
+      "title": "Good Smile Company's The God of Combined Series Gets 2nd TV Anime in 2027",
+      "description": "Final episode of 1st TV anime, Dandivine, aired on Thursday",
+      "fullDescription": "Final episode of 1st TV anime, <i>Dandivine</i>, aired on Thursday",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/good-smile-company-the-god-of-combined-series-gets-2nd-tv-anime-in-2027/.245185",
+      "pubDate": "Wed, 23 Dec 2026 19:18:25 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.9/241701/dandivine-kv.jfif.jpeg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245185"
+    },
     {
       "title": "My Deer Friend Nokotan Manga Ends in Next Chapter",
       "description": "Surreal comedy manga launched in 2019, inspired 2024 TV anime",
       "fullDescription": "Surreal comedy manga launched in 2019, inspired 2024 TV anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-22/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-23/my-deer-friend-nokotan-manga-ends-in-next-chapter/.245145",
       "pubDate": "Wed, 23 Dec 2026 19:00:00 -0500",
       "source": "Anime News Network",
       "category": "Newspaper",
@@ -56,116 +166,6 @@
       "category": "Newspaper",
       "thumbnail": null,
       "guid": "https://www.animenewsnetwork.com/cms/.245104"
-    },
-    {
-      "title": "Cells at Work! Gets Spinoff About Traditional Chinese Medicine",
-      "description": "Cells at Work! Oriental manga launches on February 17",
-      "fullDescription": "<cite>Cells at Work! Oriental</cite> manga launches on February 17",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/cells-at-work-gets-spinoff-about-traditional-chinese-medicine/.245159",
-      "pubDate": "Wed, 23 Dec 2026 16:30:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/245159/cellsatworkoriental.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245159"
-    },
-    {
-      "title": "Bocchi the Rock! Gets New Spinoff Manga",
-      "description": "Bocchi the Rock! Another Story SIDEROS RISING debuts on January 22",
-      "fullDescription": "<cite>Bocchi the Rock! Another Story SIDEROS RISING</cite> debuts on January 22",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/bocchi-the-rock-gets-new-spinoff-manga/.245181",
-      "pubDate": "Wed, 23 Dec 2026 16:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max400x400/cms/news.6/196859/bocchi-the-rock.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245181"
-    },
-    {
-      "title": "CoroCoro Ichiban! Magazine Ceases Publication",
-      "description": "Magazine's last issue ships on February 19",
-      "fullDescription": "Magazine's last issue ships on February 19",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/corocoro-ichiban-magazine-ceases-publication/.245147",
-      "pubDate": "Wed, 23 Dec 2026 15:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/245147/corocoroichiban.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245147"
-    },
-    {
-      "title": "HIDIVE to Stream Historie Anime",
-      "description": "Anime debuts on January 8",
-      "fullDescription": "Anime debuts on January 8",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/hidive-to-stream-historie-anime/.245178",
-      "pubDate": "Wed, 23 Dec 2026 14:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/244173/historie-kv2.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245178"
-    },
-    {
-      "title": "Isshiki-san Wants to Know About Love Anime's 2nd Promo Video Previews Ending Theme Song, New Cast Member",
-      "description": "Series casts Makoto Yasumura for January 7 anime",
-      "fullDescription": "Series casts Makoto Yasumura for January 7 anime",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/isshiki-san-wants-to-know-about-love-anime-2nd-promo-video-previews-ending-theme-song-new-cast-/.245170",
-      "pubDate": "Wed, 23 Dec 2026 13:29:51 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245170/isshiki-san-ending-theme-song-cover.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245170"
-    },
-    {
-      "title": "&#039;Kikansha no Mahou wa Tokubetsu desu&#039; Third Season in Production",
-      "description": "The 12th and final episode of Kikansha no Mahou wa Tokubetsu desu (A Returner&#039;s Magic Should Be Special) ended with an announcement on Thursday that the third season is in production. The website also revealed a commemorative illustration (pictured above) and an announcement video. Produced by ...",
-      "fullDescription": "The 12th and final episode of Kikansha no Mahou wa Tokubetsu desu (A Returner&#039;s Magic Should Be Special) ended with an announcement on Thursday that the third season is in production. The website also revealed a commemorative illustration (pictured above) and an announcement video. Produced by Arvo Animation, the first season aired in 12 episodes in Fall 2023. The second season premiered on October 8. Crunchyroll simulcast the anime series with subtitles outside of Asia and subsequently be...",
-      "link": "https://myanimelist.net/news/75086311?_location=rss",
-      "pubDate": "Wed, 23 Dec 2026 10:03:03 -0800",
-      "source": "MyAnimeList",
-      "category": "Newspaper",
-      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1798048866-b73a4312afb3944c70c6aba1302b7128.jpeg",
-      "guid": "https://myanimelist.net/news/75086311?_location=rss"
-    },
-    {
-      "title": "Reincarnated as a Sword Anime Gets 3rd Season",
-      "description": "Announcement commercial, visual unveiled",
-      "fullDescription": "Announcement commercial, visual unveiled",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/reincarnated-as-a-sword-anime-gets-3rd-season/.245175",
-      "pubDate": "Wed, 23 Dec 2026 12:51:19 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245175/reincarnated-as-a-sword-s3.webp",
-      "guid": "https://www.animenewsnetwork.com/cms/.245175"
-    },
-    {
-      "title": "A Returner's Magic Should Be Special Anime Gets 3rd Season",
-      "description": "Announcement trailer streamed",
-      "fullDescription": "Announcement trailer streamed",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/a-returner-magic-should-be-special-anime-gets-3rd-season/.245174",
-      "pubDate": "Wed, 23 Dec 2026 12:18:36 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245174/returner-s-magic-special-season-2-thanks.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245174"
-    },
-    {
-      "title": "ghost – end of night Anime Film's New Video Clip Highlights CG",
-      "description": "Video highlights starry sky, flower elements created by CG visual programmer Kezzardrix",
-      "fullDescription": "Video highlights starry sky, flower elements created by CG visual programmer Kezzardrix",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/ghost-end-of-night-anime-film-new-video-clip-highlights-cg/.245163",
-      "pubDate": "Wed, 23 Dec 2026 11:30:10 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/243662/hwspacia8aab56s.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245163"
-    },
-    {
-      "title": "How NOT to Summon a Demon Lord ULT Anime Reveals Returning Cast, Staff, 2027 Debut",
-      "description": "Anime gets new browser game in 2027",
-      "fullDescription": "Anime gets new browser game in 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-23/how-not-to-summon-a-demon-lord-ult-anime-reveals-returning-cast-staff-2027-debut/.245164",
-      "pubDate": "Wed, 23 Dec 2026 11:04:59 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.9/236148/3kikettei.png.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245164"
     }
   ],
   "total": 15
