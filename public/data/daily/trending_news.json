@@ -1,7 +1,40 @@
 {
-  "version": 1798211708987,
-  "fetchedAt": "2026-12-25T15:15:08.987Z",
+  "version": 1798231237707,
+  "fetchedAt": "2026-12-25T20:40:37.707Z",
   "news": [
+    {
+      "title": "A Certain Scientific Railgun Season 4's New Teaser Announces Title",
+      "description": "The YouTube channel for the franchise based on Kazuma Kamachi's A Certain Magical Index light novel series presented a new teaser promotional video on...",
+      "fullDescription": "The YouTube channel for the franchise based on Kazuma Kamachi's A Certain Magical Index light novel series presented a new teaser promotional video on...",
+      "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-25/a-certain-scientific-railgun-season-4-new-teaser-announces-title/.245230",
+      "pubDate": "Fri, 25 Dec 2026 11:22:03 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": null,
+      "guid": "https://www.animenewsnetwork.com/cms/.245230"
+    },
+    {
+      "title": "I Lost My Adventurer's License Anime's New Video Unveils Mono no Aware's Ending Song",
+      "description": "Anime premieres on January 7",
+      "fullDescription": "Anime premieres on January 7",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-25/i-lost-my-adventurer-license-anime-new-video-unveils-mono-no-aware-ending-song/.245229",
+      "pubDate": "Fri, 25 Dec 2026 11:03:48 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/242837/license.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245229"
+    },
+    {
+      "title": "&#039;Hotaru no Yomeiri&#039; Season 2 Announced for 2027",
+      "description": "The 12th and final episode of Hotaru no Yomeiri (Firefly Wedding) ended with an announcement on Saturday that a second season is in production. The official website also revealed the returning main cast, staff, a teaser visual (pictured), and an announcement promotional video. The second season is s...",
+      "fullDescription": "The 12th and final episode of Hotaru no Yomeiri (Firefly Wedding) ended with an announcement on Saturday that a second season is in production. The official website also revealed the returning main cast, staff, a teaser visual (pictured), and an announcement promotional video. The second season is scheduled to premiere on Fuji TV network in 2027. Voice actors Lynn (Bukiyou na Senpai.) and Kouki Uchiyama (Horimiya) are starring as Satoko Kirigaya and Shinpei Gotou, respectively. Staff Director: T...",
+      "link": "https://myanimelist.net/news/75094328?_location=rss",
+      "pubDate": "Fri, 25 Dec 2026 07:30:34 -0800",
+      "source": "MyAnimeList",
+      "category": "Newspaper",
+      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1798212462-f2469a90028635e33f48aaaf7a542187.jpeg",
+      "guid": "https://myanimelist.net/news/75094328?_location=rss"
+    },
     {
       "title": "Firefly Wedding Anime Gets 2nd Season in 2027",
       "description": "Takahiro Kamei returns to direct 2nd season",
@@ -133,39 +166,6 @@
       "category": "Newspaper",
       "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.9/242234/mera-death.png.jpg",
       "guid": "https://www.animenewsnetwork.com/cms/.245195"
-    },
-    {
-      "title": "Otherworldly Munchkin Anime Casts Ruriko Aoki, Makoto Furukawa",
-      "description": "Aoki, Furukawa play elf ranger, human cleric",
-      "fullDescription": "Aoki, Furukawa play elf ranger, human cleric",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-24/otherworldly-munchkin-anime-casts-ruriko-aoki-makoto-furukawa/.245186",
-      "pubDate": "Thu, 24 Dec 2026 04:11:14 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245186/selena.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245186"
-    },
-    {
-      "title": "Ryō Koshino Launches New Hazukashii Byōki de wa Arimasen Manga",
-      "description": "Manga launches on December 27",
-      "fullDescription": "Manga launches on December 27",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-24/ryo-koshino-launches-new-hazukashii-byoki-de-wa-arimasen-manga/.245113",
-      "pubDate": "Thu, 24 Dec 2026 01:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": null,
-      "guid": "https://www.animenewsnetwork.com/cms/.245113"
-    },
-    {
-      "title": "Shiritsu Para no Maru Kōkō Web Anime Shorts Get TV Anime Run",
-      "description": "Web shorts about normal high schoolers with paranormal powers launched in 2022",
-      "fullDescription": "Web shorts about normal high schoolers with paranormal powers launched in 2022",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-24/shiritsu-para-no-maru-koko-web-anime-shorts-get-tv-anime-run/.245194",
-      "pubDate": "Thu, 24 Dec 2026 00:20:40 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": null,
-      "guid": "https://www.animenewsnetwork.com/cms/.245194"
     }
   ],
   "total": 15
