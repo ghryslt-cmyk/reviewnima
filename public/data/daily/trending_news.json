@@ -1,7 +1,18 @@
 {
-  "version": 1798311289431,
-  "fetchedAt": "2026-12-26T18:54:49.431Z",
+  "version": 1798324971238,
+  "fetchedAt": "2026-12-26T22:42:51.238Z",
   "news": [
+    {
+      "title": "Horror Manga Creator Hideshi Hino Dies at 80",
+      "description": "Creator of Panorama of Hell, Red Snake, The Town of Pigs manga was diagnosed with pancreatic cancer",
+      "fullDescription": "Creator of <cite>Panorama of Hell, Red Snake, The Town of Pigs</cite> manga was diagnosed with pancreatic cancer",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-26/horror-manga-creator-hideshi-hino-dies-at-80/.245246",
+      "pubDate": "Sat, 26 Dec 2026 13:47:33 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.9/230737/hideshi-hino.png.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245246"
+    },
     {
       "title": "Horror Manga Creator Hideshi Hino Dies at 80",
       "description": "Hideshi Hino, the manga creator known for Zouroku no Kibyou and Jigokuhen, died on December 21. He was 80. Hino&#039;s daughter, Naoko Hoshino, announced his death on a statement, writing, &quot;He has departed to be with his beloved wife.&quot; She explained that the family held a private funeral i...",
@@ -155,17 +166,6 @@
       "category": "Newspaper",
       "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245204/firefly.jpg",
       "guid": "https://www.animenewsnetwork.com/cms/.245204"
-    },
-    {
-      "title": "Light Novel &#039;Shibou Yuugi de Meshi wo Kuu.&#039; Concludes with 11th Volume",
-      "description": "Yuushi Ukai&#039;s Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense novel under the MF Bunko J imprint with illustrations by Necometal in November 2022. Kadokawa published ...",
-      "fullDescription": "Yuushi Ukai&#039;s Shibou Yuugi de Meshi wo Kuu. (Playing Death Games to Put Food on the Table) light novel ended its main story with 11th volume on Friday. Ukai began penning the action suspense novel under the MF Bunko J imprint with illustrations by Necometal in November 2022. Kadokawa published the tenth volume on June 25. Monthly Comp Ace began serializing a manga adaptation by Banzai Kotobuki Daienkai in April 2023. Kadokawa released the sixth volume on July 23. Yen Press licensed the ligh...",
-      "link": "https://myanimelist.net/news/75093902?_location=rss",
-      "pubDate": "Fri, 25 Dec 2026 04:12:17 -0800",
-      "source": "MyAnimeList",
-      "category": "Newspaper",
-      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1798200032-b441dfd26b5fa2f929f423cb2c796102.jpeg",
-      "guid": "https://myanimelist.net/news/75093902?_location=rss"
     }
   ],
   "total": 15
