@@ -1,7 +1,18 @@
 {
-  "version": 1798415917091,
-  "fetchedAt": "2026-12-27T23:58:37.091Z",
+  "version": 1798437635644,
+  "fetchedAt": "2026-12-28T06:00:35.644Z",
   "news": [
+    {
+      "title": "Under Ninja Manga Goes on 3-Month Hiatus to Prepare for Final Arc",
+      "description": "Manga returns on March 29",
+      "fullDescription": "Manga returns on March 29",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-27/under-ninja-manga-goes-on-3-month-hiatus-to-prepare-for-final-arc/.245275",
+      "pubDate": "Sun, 27 Dec 2026 20:29:57 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max450x450/cms/news.3/157904/under-ninja.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245275"
+    },
     {
       "title": "Even the Student Council Has Its Holes! Anime Gets Console Game by Entergram",
       "description": "Series ended with 12th episode on Saturday",
@@ -155,17 +166,6 @@
       "category": "Newspaper",
       "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245241/bclover-final-teaser.jpg",
       "guid": "https://www.animenewsnetwork.com/cms/.245241"
-    },
-    {
-      "title": "A Tale of the Secret Saint Anime Gets 2nd Season",
-      "description": "Event also announced for July 11",
-      "fullDescription": "Event also announced for July 11",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-26/a-tale-of-the-secret-saint-anime-gets-2nd-season/.245238",
-      "pubDate": "Sat, 26 Dec 2026 09:13:19 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245238/00000121.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245238"
     }
   ],
   "total": 15
