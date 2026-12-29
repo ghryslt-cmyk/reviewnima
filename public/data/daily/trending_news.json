@@ -1,7 +1,84 @@
 {
-  "version": 1798505137485,
-  "fetchedAt": "2026-12-29T00:45:37.485Z",
+  "version": 1798530341246,
+  "fetchedAt": "2026-12-29T07:45:41.246Z",
   "news": [
+    {
+      "title": "Moriarty the Patriot Manga Takes 1-Issue Break",
+      "description": "Series returns on February 4",
+      "fullDescription": "Series returns on February 4",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-29/moriarty-the-patriot-manga-takes-1-issue-break/.245303",
+      "pubDate": "Tue, 29 Dec 2026 00:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.7/212945/moriarty.jpg.png.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245303"
+    },
+    {
+      "title": "The Happiest In The World! Manga Ends in Next Chapter",
+      "description": "Series debuted on January 26",
+      "fullDescription": "Series debuted on January 26",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/the-happiest-in-the-world-manga-ends-in-next-chapter/.245308",
+      "pubDate": "Mon, 28 Dec 2026 23:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/245308/71f4jdg1e4l.sl1200.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245308"
+    },
+    {
+      "title": "Heavenly Delusion Manga Enters Final Arc",
+      "description": "Manga skips 1 issue, returns in February 2027",
+      "fullDescription": "Manga skips 1 issue, returns in February 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/heavenly-delusion-manga-enters-final-arc/.245189",
+      "pubDate": "Mon, 28 Dec 2026 22:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/245189/heavenlydelusion.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245189"
+    },
+    {
+      "title": "Variety: Sony Removes 103-Minute Unofficial AI-Generated Demon Slayer Video",
+      "description": "News outlet: Video adapting manga's final arc taken down for copyright infringement",
+      "fullDescription": "News outlet: Video adapting manga's final arc taken down for copyright infringement",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/variety-sony-removes-103-minute-unofficial-ai-generated-demon-slayer-video/.245315",
+      "pubDate": "Mon, 28 Dec 2026 21:29:50 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.8/227747/kimetsu.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245315"
+    },
+    {
+      "title": "fhána Band to Go on Hiatus After April 2027",
+      "description": "Group to hold final performance on April 7",
+      "fullDescription": "Group to hold final performance on April 7",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/fhana-band-to-go-on-hiatus-after-april-2027/.245316",
+      "pubDate": "Mon, 28 Dec 2026 21:06:32 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/245316/977a869dc452b28944480c39dd1ed380.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245316"
+    },
+    {
+      "title": "Kimi to Hanabi to Yakusoku to Manga Adaptation Ends",
+      "description": "Series debuted on March 26",
+      "fullDescription": "Series debuted on March 26",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/kimi-to-hanabi-to-yakusoku-to-manga-adaptation-ends/.245184",
+      "pubDate": "Mon, 28 Dec 2026 21:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/245184/71yu5yr003l.sl1000.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245184"
+    },
+    {
+      "title": "6 MechaComic Original Manga Gets Live-Action Shorts on TikTok",
+      "description": "\"Kejime Tsukesasete Moraimasu. Moto Yan Bengoshi Tōya Itsuki\", \"Ore de Amaeru Renshū shite Miru?\" started streaming on Friday",
+      "fullDescription": "\"Kejime Tsukesasete Moraimasu. Moto Yan Bengoshi Tōya Itsuki\", \"Ore de Amaeru Renshū shite Miru?\" started streaming on Friday",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-28/6-mechacomic-original-manga-gets-live-action-shorts-on-tiktok/.245261",
+      "pubDate": "Mon, 28 Dec 2026 20:00:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245261/mechacomic.webp",
+      "guid": "https://www.animenewsnetwork.com/cms/.245261"
+    },
     {
       "title": "Hollywood Actor Lance Henriksen Dies at 86",
       "description": "Aliens, The Terminator films actor, Immortal Grand Prix voice actor died on December 17",
@@ -89,83 +166,6 @@
       "category": "Newspaper",
       "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/243744/tsugumiproject-kv2.jpg",
       "guid": "https://www.animenewsnetwork.com/cms/.245306"
-    },
-    {
-      "title": "OceanVeil Streams Flip Flappers Anime From January 1",
-      "description": "Series originally aired in Japan in 2016",
-      "fullDescription": "Series originally aired in Japan in 2016",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-flip-flappers-anime-from-january-1/.245295",
-      "pubDate": "Mon, 28 Dec 2026 14:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/245295/flip.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245295"
-    },
-    {
-      "title": "One-Punch Man Season 3 Part 2 Streams on Hulu in U.S., Disney+ in Canada on January 9",
-      "description": "Crunchyroll streams in Latin America, Oceania; Neflix streams in Latin America, ANZ",
-      "fullDescription": "Crunchyroll streams in Latin America, Oceania; Neflix streams in Latin America, ANZ",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/one-punch-man-season-3-part-2-streams-on-hulu-in-u.s-disney-in-canada-on-january-9/.245277",
-      "pubDate": "Mon, 28 Dec 2026 13:30:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/242696/opm-3pt2-kv.png.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245277"
-    },
-    {
-      "title": "Oceanveil Streams 'In a World Full of Zombies I'm the Only One Who Doesn't Get Attacked' Anime",
-      "description": "Series debuts on January 1",
-      "fullDescription": "Series debuts on January 1",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/oceanveil-streams-in-a-world-full-of-zombies-im-the-only-one-who-doesnt-get-attacked-anime/.245187",
-      "pubDate": "Mon, 28 Dec 2026 13:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/242682/zombie-kv.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245187"
-    },
-    {
-      "title": "&#039;Gals!&#039; Creator Mihona Fujii Begins New Manga in January 2027",
-      "description": "Manga creator Mihona Fujii announced on her X (formerly Twitter) account that she will begin serializing a new manga, titled Pappara Legal! in the March 2027 issue of Cocohana magazine on January 28, 2027. The new manga is described as a legal drama with elements of romantic comedy. Fujii expressed ...",
-      "fullDescription": "Manga creator Mihona Fujii announced on her X (formerly Twitter) account that she will begin serializing a new manga, titled Pappara Legal! in the March 2027 issue of Cocohana magazine on January 28, 2027. The new manga is described as a legal drama with elements of romantic comedy. Fujii expressed her enthusiasm for the upcoming series and encouraged readers to look forward to the new serialization. Fujii is best known for the comedy romance manga Gals!, which was serialized in Ribon Magazine f...",
-      "link": "https://myanimelist.net/news/75106068?_location=rss",
-      "pubDate": "Mon, 28 Dec 2026 09:54:21 -0800",
-      "source": "MyAnimeList",
-      "category": "Newspaper",
-      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1798480381-585d385f3142c7259097e719d5c9f89c.jpeg",
-      "guid": "https://myanimelist.net/news/75106068?_location=rss"
-    },
-    {
-      "title": "RuriDragon TV Anime Reveals Main Cast, Staff, Fall Debut in Teaser Video",
-      "description": "Chiaki Omigawa reprises role as Ruri Aoki from voice comic",
-      "fullDescription": "Chiaki Omigawa reprises role as Ruri Aoki from voice comic",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/ruridragon-tv-anime-reveals-main-cast-staff-fall-debut-in-teaser-video/.245296",
-      "pubDate": "Mon, 28 Dec 2026 12:31:44 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245296/ruri.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245296"
-    },
-    {
-      "title": "Psyren TV Anime Delays Episodes 11-13 to March 28",
-      "description": "Kagetora Rescue Arc to air 3 episodes on same day following delays; 4 new cast members revealed",
-      "fullDescription": "Kagetora Rescue Arc to air 3 episodes on same day following delays; 4 new cast members revealed",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/psyren-tv-anime-delays-episodes-11-13-to-march-28/.245302",
-      "pubDate": "Mon, 28 Dec 2026 12:13:56 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245302/psyren-new-cast.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245302"
-    },
-    {
-      "title": "Gridman Universe Announces 'Next Gridman Project' Anime",
-      "description": "Okamoto directs new anime project at TRiF Studio",
-      "fullDescription": "Okamoto directs new anime project at TRiF Studio",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-28/gridman-universe-announces-next-gridman-project-anime/.245299",
-      "pubDate": "Mon, 28 Dec 2026 11:05:58 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245299/gridman-project.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245299"
     }
   ],
   "total": 15
