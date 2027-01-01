@@ -1,7 +1,84 @@
 {
-  "version": 1798764288173,
-  "fetchedAt": "2027-01-01T00:44:48.173Z",
+  "version": 1798789403840,
+  "fetchedAt": "2027-01-01T07:43:23.840Z",
   "news": [
+    {
+      "title": "The Apothecary Diaries Anime Film Stays at #3, Godzilla Minus Zero Drops to #7",
+      "description": "Chiikawa the Movie drops to #10",
+      "fullDescription": "<cite>Chiikawa the Movie</cite> drops to #10",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/the-apothecary-diaries-anime-film-stays-at-no.3-godzilla-minus-zero-drops-to-no.7/.245323",
+      "pubDate": "Fri, 01 Jan 2027 02:30:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.9/239226/the-apothecary-diaries-movie.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245323"
+    },
+    {
+      "title": "Comiket 109 Draws 410,000 Attendees Across 3 Days",
+      "description": "Event ran for 3 days from Tuesday to Thursday",
+      "fullDescription": "Event ran for 3 days from Tuesday to Thursday",
+      "link": "https://www.animenewsnetwork.com/news/2027-01-01/comiket-109-draws-410000-attendees-across-3-days/.245367",
+      "pubDate": "Fri, 01 Jan 2027 01:35:39 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max400x400/cms/news.6/198677/comiket.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245367"
+    },
+    {
+      "title": "Voice Actress Lynn Announces Marriage",
+      "description": "Voice actress Lynn announced her marriage on her official social media account on Friday. In a handwritten message that doubled as a New Year&#039;s greeting, Lynn reported that she had recently been blessed with a good match. She also pledged to keep working hard as she balances her career and home...",
+      "fullDescription": "Voice actress Lynn announced her marriage on her official social media account on Friday. In a handwritten message that doubled as a New Year&#039;s greeting, Lynn reported that she had recently been blessed with a good match. She also pledged to keep working hard as she balances her career and home life. &quot;From now on, I will do my best while balancing work and family. I sincerely appreciate your continued support,&quot; she wrote. Lynn was born in Yokosuka, Kanagawa Prefecture, and raised...",
+      "link": "https://myanimelist.net/news/75120016?_location=rss",
+      "pubDate": "Thu, 31 Dec 2026 21:19:12 -0800",
+      "source": "MyAnimeList",
+      "category": "Newspaper",
+      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1798780693-b01d358600414a0c1ddc31e0f7d1179b.jpeg",
+      "guid": "https://myanimelist.net/news/75120016?_location=rss"
+    },
+    {
+      "title": "In Memoriam",
+      "description": "To those who left us in 2026",
+      "fullDescription": "To those who left us in 2026",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-31/in-memoriam/.245151",
+      "pubDate": "Thu, 31 Dec 2026 23:50:00 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/crop100x100gFN/cms/news.9/241537/hrr6p-qauaahdcm.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245151"
+    },
+    {
+      "title": "Voice Actress Maki Kawase Announces Marriage",
+      "description": "Voice actress Maki Kawase announced her marriage on her social media account on Friday. In her announcement, Kawase shared the news through a written message, stating, &quot;On a personal note, I would like to share that I have recently gotten married.&quot; She continued by expressing her gratitude...",
+      "fullDescription": "Voice actress Maki Kawase announced her marriage on her social media account on Friday. In her announcement, Kawase shared the news through a written message, stating, &quot;On a personal note, I would like to share that I have recently gotten married.&quot; She continued by expressing her gratitude to everyone who has supported her and reaffirmed her commitment to her profession. &quot;I will continue to approach my cherished work as a voice actress with sincerity, always striving to grow even...",
+      "link": "https://myanimelist.net/news/75119938?_location=rss",
+      "pubDate": "Thu, 31 Dec 2026 20:47:05 -0800",
+      "source": "MyAnimeList",
+      "category": "Newspaper",
+      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1798778789-7d6ba54994d0f99b4b2731ce7b782901.jpeg",
+      "guid": "https://myanimelist.net/news/75119938?_location=rss"
+    },
+    {
+      "title": "Voice Actor Junya Enoki Announces Marriage",
+      "description": "Voice actor Junya Enoki announced his marriage to TV Tokyo announcer Yuka Takezaki on his official social media account on Friday. In a written message, Enoki announced, &quot;This is a personal matter, but I am pleased to announce that I have married Yuka Takezaki from TV Tokyo.&quot; He continued ...",
+      "fullDescription": "Voice actor Junya Enoki announced his marriage to TV Tokyo announcer Yuka Takezaki on his official social media account on Friday. In a written message, Enoki announced, &quot;This is a personal matter, but I am pleased to announce that I have married Yuka Takezaki from TV Tokyo.&quot; He continued by expressing his gratitude to everyone who has supported him and stated that he would continue to devote himself to his work as an actor. &quot;I want to express my gratitude to everyone who has sup...",
+      "link": "https://myanimelist.net/news/75119815?_location=rss",
+      "pubDate": "Thu, 31 Dec 2026 19:27:10 -0800",
+      "source": "MyAnimeList",
+      "category": "Newspaper",
+      "thumbnail": "https://cdn.myanimelist.net/s/common/uploaded_files/1798773993-85119711088b1fa82f3aa2019a3fa660.jpeg",
+      "guid": "https://myanimelist.net/news/75119815?_location=rss"
+    },
+    {
+      "title": "LONA Original Anime's 1st 4 Minutes Streamed",
+      "description": "Anime by Wit Studio debuts in April with stream by HIDIVE",
+      "fullDescription": "Anime by Wit Studio debuts in April with stream by HIDIVE",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-31/lona-original-anime-1st-4-minutes-streamed/.245366",
+      "pubDate": "Thu, 31 Dec 2026 22:01:40 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/244266/character-visual.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245366"
+    },
     {
       "title": "Live-Action City Hunter 2 Film to Stream on Netflix on April 10",
       "description": "3 main leads return with Keiichirō Shiraki directing sequel",
@@ -89,83 +166,6 @@
       "category": "Newspaper",
       "thumbnail": null,
       "guid": "https://www.animenewsnetwork.com/cms/.245310"
-    },
-    {
-      "title": "Kazuki Amamiya's Himitsu no Seishun wa Yoru no Gakkō de Light Novels Get Manga Adaptation",
-      "description": "Gomachi Yamada's manga adaptation debuts on January 19",
-      "fullDescription": "Gomachi Yamada's manga adaptation debuts on January 19",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/kazuki-amamiya-himitsu-no-seishun-wa-yoru-no-gakko-de-light-novels-get-manga-adaptation/.245354",
-      "pubDate": "Wed, 30 Dec 2026 16:30:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245354/hamkde6baaagzo5.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245354"
-    },
-    {
-      "title": "OMORI Manga Switches to Bimonthly Serialization",
-      "description": "Manga launched in June 2024 with monthly serialization",
-      "fullDescription": "Manga launched in June 2024 with monthly serialization",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/omori-manga-switches-to-bimonthly-serialization/.245191",
-      "pubDate": "Wed, 30 Dec 2026 14:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/245191/omori.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245191"
-    },
-    {
-      "title": "March on Earth's Mikase Hayashi Launches New Manga in January",
-      "description": "Ao wa Megutte Haru ni Naru centers on amnesiac girl sent back in time to high school",
-      "fullDescription": "<cite>Ao wa Megutte Haru ni Naru</cite> centers on amnesiac girl sent back in time to high school",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/march-on-earth-mikase-hayashi-launches-new-manga-in-january/.245199",
-      "pubDate": "Wed, 30 Dec 2026 13:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245199/aowamegutte.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245199"
-    },
-    {
-      "title": "Duel Masters GT Manga Launches 4th Part 'Girls of Traversal'",
-      "description": "Duel Masters GT4 -Girls of Traversal- features Techno Samurai",
-      "fullDescription": "<cite>Duel Masters GT4 -Girls of Traversal-</cite> features Techno Samurai",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/duel-masters-gt-manga-launches-4th-part-girls-of-traversal/.245349",
-      "pubDate": "Wed, 30 Dec 2026 12:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245349/duel-masters-gt-part-4.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245349"
-    },
-    {
-      "title": "Mobile Suit Gundam Battle Operation 2 Game Ends Service, Gets Offline Version",
-      "description": "Game ends service in spring 2027",
-      "fullDescription": "Game ends service in spring 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/mobile-suit-gundam-battle-operation-2-game-ends-service-gets-offline-version/.245348",
-      "pubDate": "Wed, 30 Dec 2026 11:00:00 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max450x450/cms/news.6/198492/gundam-battle-operation-2.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245348"
-    },
-    {
-      "title": "K MANGA Reports Data Breach for 3rd-Party Service KARTE",
-      "description": "Some users' reference ID numbers, birth year/month exposed, but no other data or login credentials accessed",
-      "fullDescription": "Some users' reference ID numbers, birth year/month exposed, but no other data or login credentials accessed",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/k-manga-reports-data-breach-for-3rd-party-service-karte/.245339",
-      "pubDate": "Wed, 30 Dec 2026 10:00:42 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max450x450/cms/news.6/196121/k-manga_icon.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245339"
-    },
-    {
-      "title": "Shunji Etō's New Manga Launches on WEBTOON in 9 Languages",
-      "description": "The Assassin Hero's Astra Path manga launched on December 21",
-      "fullDescription": "<cite>The Assassin Hero's Astra Path</cite> manga launched on December 21",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/shunji-eto-new-manga-launches-on-webtoon-in-9-languages/.245280",
-      "pubDate": "Wed, 30 Dec 2026 04:38:22 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245280/ansatsuyuusha.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245280"
     }
   ],
   "total": 15
