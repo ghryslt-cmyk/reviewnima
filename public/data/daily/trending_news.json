@@ -1,7 +1,18 @@
 {
-  "version": 1798743858124,
-  "fetchedAt": "2026-12-31T19:04:18.124Z",
+  "version": 1798764288173,
+  "fetchedAt": "2027-01-01T00:44:48.173Z",
   "news": [
+    {
+      "title": "Live-Action City Hunter 2 Film to Stream on Netflix on April 10",
+      "description": "3 main leads return with Keiichirō Shiraki directing sequel",
+      "fullDescription": "3 main leads return with Keiichirō Shiraki directing sequel",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-31/live-action-city-hunter-2-film-to-stream-on-netflix-on-april-10/.245365",
+      "pubDate": "Thu, 31 Dec 2026 18:08:29 -0500",
+      "source": "Anime News Network",
+      "category": "Newspaper",
+      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245365/20270101-img01-819x1024.jpg",
+      "guid": "https://www.animenewsnetwork.com/cms/.245365"
+    },
     {
       "title": "Rock Band Unison Square Garden Returns from Hiatus",
       "description": "The official website of Japanese rock band Unison Square Garden announced on Friday that the band will resume activities with Kousuke Saitou on vocals and guitar, alongside bassist Tomoya Tabuchi, following a six-month hiatus. The band also announced its first live performances since resuming activi...",
@@ -155,17 +166,6 @@
       "category": "Newspaper",
       "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max600x600/cms/news.10/245280/ansatsuyuusha.jpg",
       "guid": "https://www.animenewsnetwork.com/cms/.245280"
-    },
-    {
-      "title": "Akira Akatsuki to End Glico With Landmines Manga on January 8",
-      "description": "Manga adaptation of Yugo Aosaki novel launched in October 2024",
-      "fullDescription": "Manga adaptation of Yugo Aosaki novel launched in October 2024",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-30/akira-akatsuki-to-end-glico-with-landmines-manga-on-january-8/.245292",
-      "pubDate": "Wed, 30 Dec 2026 04:32:38 -0500",
-      "source": "Anime News Network",
-      "category": "Newspaper",
-      "thumbnail": "https://www.animenewsnetwork.com//cdn.animenewsnetwork.com/thumbnails/max300x600/cms/news.10/245292/jiraiglico-mangavol01.jpg",
-      "guid": "https://www.animenewsnetwork.com/cms/.245292"
     }
   ],
   "total": 15
